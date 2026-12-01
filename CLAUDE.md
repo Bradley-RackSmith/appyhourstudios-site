@@ -21,7 +21,7 @@ anything private here: personal email addresses, keys, tokens, unreleased plans.
 | `skyfill/` | Skyfill Squares: home, support, privacy, `assets/` (icon, screenshots and link preview made from the game's store frames in `~/dev/skyfill-squares/docs/store/`) |
 | `ricoshot/` | Ricoshot: Slime Siege: home, support, privacy, `assets/` (icon from `~/dev/ricoshot`, screenshots captured from the simulator, link preview drawn to match) |
 | `honeyspell/` | Honeyspell: Word Hive Puzzle: home, support, privacy, `assets/` (icon, screenshots from the raw simulator shots in `~/dev/honeyspell/build/raw`, link preview cut from `docs/store/header-and-search/`) |
-| `beeplings/` | Beeplings: Robot Learning (kids' learning game, ages 2-6): home, support, privacy, `assets/` (icon and favicon from `~/dev/beeplings`; screenshots and link preview still to come). Its privacy policy is the Kids-category one: no data collected, no ads. |
+| `beeplings/` | Beeplings: Robot Learning (kids' learning game, ages 2-6): home, support, privacy, `assets/` (icon and favicon from `~/dev/beeplings`; screenshots captured from the simulator with its debug launch arguments, link preview drawn from three of them). Its privacy policy is the Kids-category one: no data collected, no ads. |
 
 Each app's pages keep their own look, inside one shared frame:
 
