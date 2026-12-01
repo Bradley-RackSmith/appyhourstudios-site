@@ -248,3 +248,6 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .studio { display: flex; align-items: center; flex: none; padding-right: 12px; border-right: 1px solid rgba(255, 255, 255, 0.24); }
 .studio img { display: block; width: 32px; height: 32px; object-fit: contain; padding: 2px 4px; border-radius: 8px; background: linear-gradient(160deg, #f6f7ff, #d9deef); }
 .studio:hover img { transform: translateY(-1px); }
+
+/* Long email addresses wrap on the narrowest phones instead of pushing the page sideways. */
+a[href^="mailto:"] { overflow-wrap: anywhere; }

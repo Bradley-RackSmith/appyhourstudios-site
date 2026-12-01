@@ -53,7 +53,7 @@ img { max-width: 100%; display: block; }
   border-image: linear-gradient(90deg, #34c3e6, #2f8fe0 35%, #f28a2e 70%, #ec6a5a) 1;
 }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 58px; gap: 12px; }
-.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 800; letter-spacing: 0.2px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 800; letter-spacing: 0.2px; white-space: nowrap; }
 .brand img { width: 32px; height: 32px; border-radius: 8px; }
 .nav { display: flex; gap: 18px; }
 .nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 15px; }
@@ -84,10 +84,34 @@ img { max-width: 100%; display: block; }
 .badge.soon { background: var(--asphalt-3); color: var(--muted); border: 1px solid var(--line); cursor: default; }
 .small { font-size: 14px; color: var(--muted); }
 
-/* The store screenshots: a row to swipe along, each snapping into place. */
-.shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 28px 16px; scrollbar-width: thin; }
-.shot { flex: 0 0 min(560px, 86vw); scroll-snap-align: center; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--asphalt-2); }
-.shot img { width: 100%; height: auto; aspect-ratio: 2868 / 1320; }
+/* The store screenshots: a grid, the best six first and the rest behind "More screenshots".
+   Each opens the full-size picture. No sideways scrolling at any width. */
+.gallery { padding: 28px 0 8px; }
+.shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.shot { display: block; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--asphalt-2); transition: transform 0.15s, border-color 0.15s; }
+.shot:hover { transform: translateY(-2px); border-color: var(--muted); }
+.shot img { display: block; width: 100%; height: auto; aspect-ratio: 2868 / 1320; }
+.more-shots { margin: 14px 0 0; padding: 0; background: none; border: 0; }
+.more-shots > summary { display: inline-block; padding: 10px 18px; border: 1px solid var(--line); border-radius: 999px; background: var(--asphalt-3); color: var(--text); font-size: 15px; list-style: none; }
+.more-shots > summary::-webkit-details-marker { display: none; }
+.more-shots > summary::after { content: " +"; color: var(--muted); }
+.more-shots[open] > summary::after { content: " –"; }
+.more-shots > .shots { margin-top: 14px; }
+@media (max-width: 900px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .shots { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .shot, .shot:hover { transition: none; transform: none; } }
+
+/* Night, rain and fog: two pictures with their words underneath. */
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 26px; }
+.feature { margin: 0; }
+.feature figcaption { padding: 14px 2px 0; }
+.feature h3 { margin: 0 0 6px; }
+.feature p { margin: 0; color: var(--muted); font-size: 15.5px; }
+@media (max-width: 760px) { .pair { grid-template-columns: 1fr; } }
+
+/* "Coming soon" on features of the next update: take the tag out on release day. */
+.tag { display: inline-block; vertical-align: middle; margin-left: 6px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: #1a1300; background: var(--gold); }
+h2 .tag { vertical-align: 6px; }
 
 /* The preview video */
 video.preview { width: 100%; height: auto; margin-top: 22px; border-radius: var(--radius); border: 1px solid var(--line); background: #000; }
@@ -105,14 +129,14 @@ h3 { margin: 0 0 6px; font-size: 19px; }
 .card .kicker { font-size: 13px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
 
 /* The track library */
-.tracks { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-top: 26px; }
+.tracks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 22px; margin-top: 26px; }
 .tracks h3 { font-size: 15px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--gold); }
 .tracks ul { list-style: none; margin: 0; padding: 0; }
 .tracks li { padding: 9px 0; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 12px; }
 .tracks li span { color: var(--muted); font-size: 14.5px; text-align: right; }
 
 /* Free vs Full Garage */
-.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 26px; }
+.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px; margin-top: 26px; }
 .tier { border-radius: var(--radius); padding: 24px; border: 1px solid var(--line); background: var(--asphalt-3); }
 .tier.paid { border-color: var(--red); box-shadow: 0 0 0 1px var(--red) inset; }
 .tier h3 { font-size: 22px; }
@@ -158,3 +182,6 @@ footer a { color: var(--muted); }
 .studio { display: flex; align-items: center; flex: none; padding-right: 12px; border-right: 1px solid rgba(255, 255, 255, 0.24); }
 .studio img { display: block; width: 32px; height: 32px; object-fit: contain; padding: 2px 4px; border-radius: 8px; background: linear-gradient(160deg, #f6f7ff, #d9deef); }
 .studio:hover img { transform: translateY(-1px); }
+
+/* Long email addresses wrap on the narrowest phones instead of pushing the page sideways. */
+a[href^="mailto:"] { overflow-wrap: anywhere; }
