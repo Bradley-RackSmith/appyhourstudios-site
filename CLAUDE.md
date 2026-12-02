@@ -21,6 +21,7 @@ anything private here: personal email addresses, keys, tokens, unreleased plans.
 | `skyfill/` | Skyfill Squares: home, support, privacy, `assets/` (icon, screenshots and link preview made from the game's store frames in `~/dev/skyfill-squares/docs/store/`) |
 | `ricoshot/` | Ricoshot: Slime Siege: home, support, privacy, `assets/` (icon from `~/dev/ricoshot`, screenshots captured from the simulator, link preview drawn to match) |
 | `honeyspell/` | Honeyspell: Word Hive Puzzle: home, support, privacy, `assets/` (icon, screenshots from the raw simulator shots in `~/dev/honeyspell/build/raw`, link preview cut from `docs/store/header-and-search/`) |
+| `spellbrew/` | Spellbrew: Word Sort Puzzle: home, support and privacy, `assets/` (icon and favicon from `~/dev/spellbrew`'s app icon, link preview drawn from it). No screenshots yet: the home page shows three vials drawn in CSS until the game's simulator shots are in. AdMob ads, so its privacy policy follows Honeyspell's. App Store Apple ID 6841701589. |
 | `beeplings/` | Beeplings: Robot Learning (kids' learning game, ages 2-6): home, support, privacy, `assets/` (icon and favicon from `~/dev/beeplings`; screenshots captured from the simulator with its debug launch arguments, link preview drawn from three of them). Its privacy policy is the Kids-category one: no data collected, no ads. |
 
 Each app's pages keep their own look, inside one shared frame:
@@ -52,7 +53,7 @@ and name sit on a dark navy "aurora" band (`.band`, on the home and 404 pages) o
   `toolbox.marketingtools.apple.com/api/v2/badges/...`. Apple's rules: don't recolour or restyle
   it, at least 40px tall, one per layout area. If Apple moves the tool again, the badge needs repointing.
 - **No analytics, trackers or third-party scripts.** The privacy policies promise none.
-- **Support addresses:** `reroute.support@appyhourstudios.com`, `racksmith.support@appyhourstudios.com`, `skyfill.support@appyhourstudios.com`, `ricoshot.support@appyhourstudios.com`, `honeyspell.support@appyhourstudios.com`, `beeplings.support@appyhourstudios.com`.
+- **Support addresses:** `reroute.support@appyhourstudios.com`, `racksmith.support@appyhourstudios.com`, `skyfill.support@appyhourstudios.com`, `ricoshot.support@appyhourstudios.com`, `honeyspell.support@appyhourstudios.com`, `beeplings.support@appyhourstudios.com`, `spellbrew.support@appyhourstudios.com`.
 - **When a stylesheet or script changes**, bump its `?v=` in the pages that load it (RackSmith
   uses `style.css?v=…` and `site.js?v=…`), or visitors keep the old cached copy.
 - **Privacy policies:** change the "Last updated" date whenever the wording changes.
