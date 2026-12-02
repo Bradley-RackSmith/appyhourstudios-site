@@ -17,7 +17,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/icon.png">
-  <link rel="stylesheet" href="style.css?v=1">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
   <header class="top">
@@ -26,6 +26,7 @@
       <nav class="nav">
         <a href="#play" class="hide-sm">How it plays</a>
         <a href="#rooms" class="hide-sm">The apothecary</a>
+        <a href="#workshop" class="hide-sm">Workshop</a>
         <a href="#faq">FAQ</a>
         <a href="support.html">Support</a>
       </nav>
@@ -43,14 +44,17 @@
       </div>
       <p class="small">Free on iPhone. Plays offline. No timers, ever.</p>
 
-      <!-- Until the screenshots are in: three vials drawn in CSS. Theme: Pets. -->
-      <div class="vials" role="img" aria-label="Three vials: the middle one is corked and glowing, brewed into the word CAT; the other two still hold mixed-up letters for DOG and PIG.">
-        <div class="vial"><span class="bubble" style="--c: var(--amber)">O</span><span class="bubble" style="--c: var(--pink)">P</span><span class="bubble" style="--c: var(--amber)">D</span></div>
-        <div class="vial brewed"><span class="bubble" style="--c: var(--lime)">C</span><span class="bubble" style="--c: var(--lime)">A</span><span class="bubble" style="--c: var(--lime)">T</span></div>
-        <div class="vial"><span class="bubble" style="--c: var(--pink)">I</span><span class="bubble" style="--c: var(--amber)">G</span><span class="bubble" style="--c: var(--pink)">G</span></div>
-      </div>
-      <p class="vials-caption">Theme: Pets. One down, two to brew.</p>
     </div>
+  </div>
+
+  <!-- The App Store screenshots (from ~/dev/spellbrew/docs/store), in a grid that wraps: no sideways scrolling. -->
+  <div class="shots" aria-label="Screenshots">
+    <img src="assets/shot-play.webp" width="600" height="1304" loading="lazy" alt="Sort the letters, brew the words: a Vehicles level with CAB brewed and the letters of CAN and VAT still to sort, and an R in the cauldron">
+    <img src="assets/shot-howto.webp" width="600" height="1304" loading="lazy" alt="Easy to learn, magic to master: Fig's how-to-play guide, bringing an R back from the cauldron">
+    <img src="assets/shot-daily.webp" width="600" height="1304" loading="lazy" alt="A new Daily Brew every day: the same Toys puzzle for everyone, with a streak to keep">
+    <img src="assets/shot-workshop.webp" width="600" height="1304" loading="lazy" alt="Decorate Fig's Workshop: shelves, a moon window, candles and a rug placed around Fig's cauldron">
+    <img src="assets/shot-hats.webp" width="600" height="1304" loading="lazy" alt="Dress up Fig: a wizard hat, flower crown, party hat, chef's hat, royal crown and a starry halo">
+    <img src="assets/shot-home.webp" width="600" height="1304" loading="lazy" alt="Eight enchanted rooms to explore: the home screen in Crystal Caverns, with Fig, the Play button and the Daily Brew">
   </div>
 
   <section class="alt" id="play">
@@ -58,12 +62,12 @@
       <h2>A sorting puzzle that spells</h2>
       <p>If you've ever sorted colored water into tubes, you already know how to play. The twist: every full vial has to spell a word.</p>
       <div class="grid">
-        <div class="card"><div class="kicker">Sort</div><h3>Tap, lift, drop</h3><p>Tap a vial to lift its top letter, then tap another vial with room to drop it in. Only the top letter can move.</p></div>
+        <div class="card"><div class="kicker">Sort</div><h3>Tap, lift, drop</h3><p>Tap a vial to lift its last letter, then tap another vial with room to drop it in. Only the last letter in a vial can move.</p></div>
         <div class="card"><div class="kicker">Cauldron</div><h3>Room to think</h3><p>The cauldron below the vials holds a couple of letters for later, while you dig out the one you need.</p></div>
         <div class="card"><div class="kicker">Brew</div><h3>Every vial a word</h3><p>Fill a vial so it spells a real word and it's corked and glows with its potion color. Brew them all to finish the level.</p></div>
         <div class="card"><div class="kicker">Moves</div><h3>Fewer moves, more stars</h3><p>Each level gives you a number of moves. Finish with moves to spare for three stars. Undo takes back a slip.</p></div>
         <div class="card"><div class="kicker">Colors</div><h3>A clue that fades</h3><p>At first every letter is tinted with its word's color, so it plays like a color sort. Later the colors fade, and the theme becomes your clue.</p></div>
-        <div class="card"><div class="kicker">Fig</div><h3>A cat who teaches</h3><p>Fig, a round violet cat apprentice in a wizard's hat, shows you the ropes, cheers every cork and hands out a gift each day.</p></div>
+        <div class="card"><div class="kicker">Fig</div><h3>A cat who teaches</h3><p>Fig, a round violet cat apprentice in a wizard's hat, shows you the ropes, cheers every cork and hands out a gift each day. Dress Fig up in a flower crown, a party hat or a royal crown.</p></div>
       </div>
     </div>
   </section>
@@ -77,7 +81,7 @@
         <div class="step"><span class="bubble" style="--c: #e2b12c">G</span><div><div class="when">From level 6</div><h3>Golden letters</h3><p>Brew one into a word for bonus coins.</p></div></div>
         <div class="step"><span class="bubble" style="--c: var(--ruby)">★</span><div><div class="when">Every 10th level</div><h3>Grand Brew</h3><p>More mixing, fewer spare moves, a bigger reward.</p></div></div>
         <div class="step"><span class="bubble" style="--c: rgba(167, 100, 240, 0.45)">A</span><div><div class="when">From level 21</div><h3>Faded colors</h3><p>The tints start to fade, and the theme does more of the work.</p></div></div>
-        <div class="step"><span class="bubble" style="--c: var(--violet)">?</span><div><div class="when">From level 30</div><h3>Mystery letters</h3><p>Hidden until they're the top letter in their vial.</p></div></div>
+        <div class="step"><span class="bubble" style="--c: var(--violet)">?</span><div><div class="when">From level 30</div><h3>Mystery letters</h3><p>Hidden until they're the last letter in their vial.</p></div></div>
       </div>
     </div>
   </section>
@@ -104,11 +108,22 @@
     </div>
   </section>
 
-  <section id="faq">
+  <section id="workshop">
+    <div class="wrap">
+      <h2>Decorate Fig's Workshop</h2>
+      <p>Spend the coins you earn on 18 cozy pieces of decor for Fig's room, from a rug and a candle trio to a moon window and a grand clock. Finishing each room of levels unlocks two new pieces.</p>
+      <div class="grid">
+        <div class="card"><div class="kicker">Familiars</div><h3>Friends who help</h3><p>Furnish the Workshop and familiars move in, each with a perk: Hoot the Owl brings a free Peek every day, Pip the Frog more coins from levels, Glim the Firefly a faster Wishing Cauldron and Moss the Snail a free Color Drop every day.</p></div>
+        <div class="card"><div class="kicker">Fig's hats</div><h3>Dress up Fig</h3><p>A flower crown, a party hat, a chef's hat and a royal crown for coins, and a starry halo for stars. Fig wears it everywhere.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
     <div class="wrap">
       <h2>Questions</h2>
       <details><summary>Which iPhones does it run on?</summary><p>Any iPhone with iOS 18 or later.</p></details>
-      <details><summary>Is it free?</summary><p>Yes. The game is free to play, with an ad between some levels (from level 13, never after the Daily Brew) and optional videos for rewards. Optional in-app purchases include Remove Ads, a Starter Bundle of coins and boosters, coin packs, the Wishing Cauldron and a Rescue Kit for when you're out of moves.</p></details>
+      <details><summary>Is it free?</summary><p>Yes. The game is free to play, with an ad between some levels (from level 13, never after the Daily Brew) and optional videos for rewards. Optional in-app purchases include Remove Ads, a Starter Bundle of coins and boosters, coin packs (for boosters, Workshop decor and Fig's hats), the Wishing Cauldron and a Rescue Kit for when you're out of moves.</p></details>
       <details><summary>Do the levels run out?</summary><p>No. Every level is built on your phone from its number, so after the eight rooms the puzzles keep coming. Every level can be solved.</p></details>
       <details><summary>Which words count?</summary><p>Everyday English words of three to seven letters. A full vial brews if it spells any real word, even if it isn't the one the level had in mind.</p></details>
       <details><summary>Does it work offline?</summary><p>Yes. Every level, including the Daily Brew, plays without a connection. Ads need one.</p></details>
