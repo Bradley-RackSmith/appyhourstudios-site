@@ -158,3 +158,13 @@ footer a { color: var(--muted); }
   /* Phones: only Support stays in the menu, so the app's name has room. */
   .nav a:not([href*="support"]) { display: none; }
 }
+
+/* The closing download band at the end of the home page: the icon, one line, the App Store
+   badge (or Coming soon), and what it needs. */
+.get { text-align: center; padding: 76px 0 84px; border-top: 1px solid var(--line); background: radial-gradient(600px 320px at 50% 0%, rgba(255, 201, 60, 0.22), transparent 75%); }
+.get-icon { display: block; width: 96px; height: 96px; border-radius: 22px; margin: 0 auto 20px; box-shadow: 0 12px 40px rgba(14, 42, 74, 0.45); }
+.get h2 { margin: 0 0 10px; }
+.get .get-lede { max-width: 560px; margin: 0 auto 26px; color: var(--muted); font-size: clamp(17px, 2.2vw, 20px); }
+.get .req { max-width: 560px; margin: 16px auto 0; color: var(--muted); font-size: 14px; }
+.req span { white-space: nowrap; }
+@media (max-width: 360px) { .req span { white-space: normal; } }

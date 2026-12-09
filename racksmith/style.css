@@ -304,3 +304,8 @@ a[href^="mailto:"] { overflow-wrap: anywhere; }
   .nav { gap: 10px; }
   .nav a { font-size: 14px; }
 }
+
+/* What the app needs, under the closing badge. */
+.cta .req { margin: 18px auto 0; color: var(--muted); font-size: 14px; }
+.req span { white-space: nowrap; }
+@media (max-width: 360px) { .req span { white-space: normal; } }
