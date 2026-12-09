@@ -135,7 +135,7 @@ h3 { margin: 0 0 6px; font-size: 19px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 26px; }
 .card { background: var(--asphalt-3); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
 .card p { margin: 0; color: var(--muted); font-size: 15.5px; }
-.card .kicker { font-size: 13px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
+.card .kicker { font-size: 13px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: #e85a47; margin-bottom: 8px; }
 
 /* The track library */
 .tracks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 22px; margin-top: 26px; }
@@ -209,7 +209,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere; }
 }
 @media (max-width: 400px) {
   /* Phones: only Support stays in the menu, so the app's name has room. */
-  .nav a:not([href*="support"]) { display: none; }
+  .nav a:not([href*="support"]):not(.nav-cta) { display: none; }
 }
 
 /* The closing download band at the end of the home page: the icon, one line, the App Store
@@ -228,7 +228,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere; }
    .spot        a feature spotlight: a wide screenshot beside its story
    .features    the smaller features as a light list, three across, no boxes
                 (.two and .four for two or four across) */
-:root { --accent: var(--red); }
+:root { --accent: #e85a47; }
 .intro { text-align: center; max-width: 760px; margin: 0 auto 8px; }
 .intro h2 + p { margin: 0 auto; }
 
@@ -293,3 +293,17 @@ section .spot + .features { margin-top: 64px; }
 /* Even line breaks: headings and taglines balanced, no lone last word in paragraphs. */
 h1, h2, h3, .tagline, .lede, summary { text-wrap: balance; }
 p, li, figcaption { text-wrap: pretty; }
+
+/* "Get the app" in the top bar: a text button to the App Store (Apple's badge stays in the hero and closing band). */
+.nav { align-items: center; }
+.nav a.nav-cta { color: #fff; background: var(--red-dark); padding: 7px 14px; border-radius: 999px; font-weight: 700; white-space: nowrap; }
+.nav a.nav-cta:hover { background: var(--red); color: #fff; }
+@media (max-width: 400px) {
+  .nav { gap: 8px; }
+  .nav a.nav-cta { padding: 6px 12px; }
+  .crumbs .brand { font-size: 14.5px; }
+  .nav-cta .more { display: none; }  /* just "Get", like the App Store's own button */
+}
+@media (max-width: 374px) {
+  .crumbs .brand { font-size: 0; gap: 0; }  /* the smallest phones keep the icon; the hero names the app */
+}

@@ -31,7 +31,7 @@ Each app's pages keep their own look, inside one shared frame:
   strip beneath. It opens with `.crumbs`: the studio's hourglass mark on a light tile
   (`../assets/appy-hour-mark-72.webp`, linking to the studio home), a divider, then the app's icon and
   name (linking to the app's home), the name set in the studio's Fredoka SemiBold (the `.crumbs .brand` rule at the end of each app's `style.css`), except RackSmith, which keeps its own Teko. The top nav is the **same on every page of an app**: the home
-  page's sections (as `./#…` on other pages) and **Support**, with `aria-current="page"` on the page you're on.
+  page's sections (as `./#…` on other pages) and **Support**, with `aria-current="page"` on the page you're on. Live games end the nav with a **Get the app** button (`a.nav-cta`, the app's accent colour, linking to its App Store page; just "Get" on phones): add it on release day.
 - **Footer:** `© 2026 Appy Hour Studios, LLC` (linking to the studio home), then **Home · Support ·
   Privacy** (· **Press** where there's a press kit).
 - **Titles:** `<App name>: <what it is> for iPhone` on the home page (under 60 characters, the words people search for: "Word Sort Puzzle", "Star-Block Puzzle"), then `Support · <App>`, `Privacy Policy · <App>`, `Press kit · <App>`.
@@ -82,6 +82,9 @@ and name sit on a dark navy "aurora" band (`.band`, on the home and 404 pages) o
 - **Privacy policies:** change the "Last updated" date whenever the wording changes.
 - **Images:** WebP where possible, sized for how they're shown, with `width`/`height` and alt text.
 - **Check every change at phone width** (375px) as well as desktop, with no sideways scrolling.
+- **Contrast:** all text meets WCAG AA against what's behind it (4.5:1, or 3:1 for large text). Kickers and small
+  labels in an app's accent colour are the usual risk: use a deeper or lighter shade of it for text if needed.
+- **Email addresses** in links have `<wbr>` before the `@`, so on phones they wrap there, not mid-word.
 
 ## Search (SEO)
 
