@@ -89,9 +89,11 @@ and name sit on a dark navy "aurora" band (`.band`, on the home and 404 pages) o
   for home pages), `og:` tags (type, site_name, title, description, url, a 1200×630 image) and `twitter:card`.
   Support, privacy and press pages share their app's `og-image.jpg`.
 - Each app's home page has a `MobileApplication` block of structured data (`application/ld+json`): name, url,
-  description, image, iOS version, category, publisher, and for live apps a free `Offer` and the App Store
-  `installUrl`. The studio home has the `Organization` and `WebSite`. Keep the facts in step with the page
-  (iOS version, price). Never add ratings or reviews that aren't real.
+  description, image, iOS version, category, publisher, four `screenshot`s from the gallery, and for live apps a
+  free `Offer`, the App Store `installUrl` and `sameAs`. Every app page also has a `BreadcrumbList`
+  (Appy Hour Studios › App › Page). The studio home has the `Organization` (founder, Orlando) and `WebSite`.
+  Keep the facts in step with the page (iOS version, price). Never add ratings or reviews that aren't real:
+  Google's Rich Results Test passes without them, flagging only the optional `aggregateRating`.
 - `sitemap.xml` lists every page (not `404.html`, which is `noindex`): add new pages to it, and update a
   page's `<lastmod>` when its content changes. `robots.txt` points to it.
 
