@@ -17,6 +17,7 @@ anything private here: personal email addresses, keys, tokens, unreleased plans.
 | `reroute/` | ReRoute Racing: home, support, privacy, press kit, `assets/` |
 | `reroute/remote-settings.json` | **Read by the live ReRoute app at launch** (map services on, slow or off; busy message). A broken file affects every player: keep it valid JSON and change it only on purpose. |
 | `racksmith/` | RackSmith Fitness: home, support, privacy, press kit (`press.html`, files in `press/`) |
+| `racksmith/fonts/` | Teko (headings) and Inter (text), Latin sets from Google Fonts, with their `OFL-*.txt` licences: keep them together |
 | `racksmith/site.js` | `LIVE` (the version on the App Store), `APP_LIVE`, `APP_URL`; items tagged `data-v`, `data-only`, `data-until` show or hide by version |
 | `skyfill/` | Skyfill Squares: home, support, privacy, `assets/` (icon, screenshots and link preview made from the game's store frames in `~/dev/skyfill-squares/docs/store/`) |
 | `ricoshot/` | Ricoshot: Slime Siege: home, support, privacy, `assets/` (icon from `~/dev/ricoshot`, screenshots captured from the simulator, link preview drawn to match) |
@@ -54,10 +55,13 @@ and name sit on a dark navy "aurora" band (`.band`, on the home and 404 pages) o
 
 - **Addresses are lowercase** (`/reroute/support.html`); `404.html` redirects mixed-case ones.
 - **Copyright:** "© 2026 Appy Hour Studios, LLC". The LLC is named as developer in the press kit and privacy policies.
-- **App Store buttons:** Apple's official white "Download on the App Store" badge, loaded from
-  `toolbox.marketingtools.apple.com/api/v2/badges/...`. Apple's rules: don't recolour or restyle
-  it, at least 40px tall, one per layout area. If Apple moves the tool again, the badge needs repointing.
-- **No analytics, trackers or third-party scripts.** The privacy policies promise none.
+- **App Store buttons:** Apple's official white "Download on the App Store" badge, an unchanged copy
+  of the SVG from Apple's marketing tools (`toolbox.marketingtools.apple.com`), served from
+  `assets/app-store-badge.svg` (`../assets/app-store-badge.svg` on app pages). Apple's rules: don't
+  recolour, restyle or edit it, at least 40px tall, one per layout area.
+- **No analytics, trackers or third-party scripts, and nothing loaded from other servers.** Fonts,
+  the badge and images are all served from this site (RackSmith's Teko and Inter are in
+  `racksmith/fonts/` with their licences). The privacy policies promise none.
 - **Support addresses:** `reroute.support@appyhourstudios.com`, `racksmith.support@appyhourstudios.com`, `skyfill.support@appyhourstudios.com`, `ricoshot.support@appyhourstudios.com`, `honeyspell.support@appyhourstudios.com`, `beeplings.support@appyhourstudios.com`, `spellbrew.support@appyhourstudios.com`.
 - **When a stylesheet or script changes**, bump its `?v=` in the pages that load it (RackSmith
   uses `style.css?v=…` and `site.js?v=…`), or visitors keep the old cached copy.

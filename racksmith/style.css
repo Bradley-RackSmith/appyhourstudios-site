@@ -1,6 +1,9 @@
 /* RackSmith Fitness website, in the 2.0 look: "forged, not framed".
    The app's palette (src/theme.ts) on filled surfaces with no outlines, one amber
    action per view, Teko capitals for headings and numbers, small dim labels. */
+/* Teko and Inter (SIL Open Font License: fonts/OFL-*.txt), served from this site, Latin set only. */
+@font-face { font-family: "Teko"; font-weight: 600; font-display: swap; src: url("fonts/Teko-600-latin.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 400 600; font-display: swap; src: url("fonts/Inter-latin.woff2") format("woff2"); }
 :root {
   --bg: #0a0a0a;
   --card: #141413;
