@@ -109,72 +109,93 @@ a:hover { color: var(--orange-ink); }
   color: var(--text);
 }
 
-/* The apps, grouped by kind (Games, Fitness), each card with its App Store status. */
-.group { margin: 36px 0 0; }
-.group + .group { margin-top: 32px; }
-.group-title { font-size: 19px; margin: 0 0 12px; }
-.group-title::after { content: ""; display: block; width: 56px; height: 4px; margin-top: 4px; border-radius: 2px; background: var(--tiles); }
-.apps { display: grid; gap: 16px; }
+/* The apps, grouped by kind (Games, Fitness): two columns of cards on wide screens, each with the
+   app's own art, its App Store status, and a link to the App Store when it's out. */
+main.wrap { max-width: 1080px; }
+.group { margin: 40px 0 0; }
+.group + .group { margin-top: 36px; }
+.group-title { font-size: 21px; margin: 0 0 14px; }
+.group-title::after, .about h2::after, .contact h2::after { content: ""; display: block; width: 56px; height: 4px; margin-top: 5px; border-radius: 2px; background: var(--tiles); }
+.apps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+@media (min-width: 760px) { .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .app {
   position: relative;
-  overflow: hidden;
   display: flex;
-  gap: 18px;
-  align-items: center;
-  padding: 18px 18px 18px 24px;
+  flex-direction: column;
+  overflow: hidden;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  color: var(--text);
-  text-decoration: none;
   box-shadow: 0 4px 18px rgba(20, 26, 58, 0.07);
   transition: box-shadow 0.2s, transform 0.2s;
 }
-/* Each card's edge: cool tones down the side, warming toward the bottom. */
-.app::before {
-  content: "";
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: 6px;
-  background: linear-gradient(180deg, var(--cyan), var(--blue) 40%, var(--orange) 75%, var(--coral));
-}
-.app:hover {
-  color: var(--text);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(47, 143, 224, 0.18), 0 2px 6px rgba(242, 138, 46, 0.12);
-}
+.app:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(47, 143, 224, 0.18), 0 2px 6px rgba(242, 138, 46, 0.12); }
+.app:focus-within { outline: 3px solid var(--blue); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .app, .app:hover { transition: none; transform: none; } }
-.app img, .placeholder { width: 88px; height: 88px; border-radius: 20px; flex: none; }
-.placeholder {
-  display: grid;
-  place-items: center;
-  font-size: 40px;
-  font-weight: 800;
-  background: linear-gradient(135deg, var(--cyan), var(--blue), var(--orange), var(--coral));
-  color: #fff;
-}
-.app-head { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 0 0 4px; }
-.app h3 { margin: 0; font-size: 21px; }
+.art { display: block; width: 100%; height: auto; aspect-ratio: 640 / 336; object-fit: cover; border-bottom: 1px solid var(--line); }
+.body { display: flex; flex-direction: column; flex: 1; padding: 18px 20px 18px; }
+.app-head { display: flex; align-items: center; gap: 14px; margin: 0 0 10px; }
+.app-head > div { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.icon { width: 56px; height: 56px; border-radius: 13px; flex: none; box-shadow: 0 2px 6px rgba(20, 26, 58, 0.15); }
+.app h3 { margin: 0; font-size: 21px; line-height: 1.2; }
+.app h3 a { color: var(--text); text-decoration: none; }
+.app h3 a:focus { outline: none; }
+/* The whole card opens the app's site; the App Store link sits above that. */
+.stretch::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .status { padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: 0.02em; white-space: nowrap; }
 .status.live { color: var(--blue-ink); background: rgba(47, 143, 224, 0.12); }
 .status.soon { color: var(--orange-ink); background: rgba(242, 138, 46, 0.13); }
-.app p { margin: 0 0 6px; color: var(--muted); }
-.more { color: var(--orange-ink); font-weight: 600; font-size: 15px; }
+.app p { margin: 0 0 14px; color: var(--muted); }
+.links { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+.more { color: var(--orange-ink); font-weight: 700; font-size: 15.5px; }
 .app:hover .more { color: var(--blue-ink); }
+.store { position: relative; z-index: 2; padding: 6px 14px; border-radius: 999px; background: var(--night); color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; white-space: nowrap; }
+.store:hover, .store:focus-visible { background: var(--blue-ink); color: #fff; }
+/* A lone card (Fitness) spans the row: its art on the left on wide screens. */
+@media (min-width: 760px) {
+  .app.wide { grid-column: 1 / -1; flex-direction: row; }
+  .app.wide .art { width: 48%; aspect-ratio: auto; border-bottom: 0; border-right: 1px solid var(--line); }
+  .app.wide .body { padding: 24px 26px; justify-content: center; }
+}
 
-.contact { margin-top: 36px; }
-.contact h2 { font-size: 19px; margin: 0 0 10px; }
-.contact h2::after { content: ""; display: block; width: 56px; height: 4px; margin-top: 4px; border-radius: 2px; background: var(--tiles); }
-.contact ul { margin: 0; padding-left: 20px; color: var(--muted); }
-.contact li { margin: 4px 0; overflow-wrap: anywhere; }
+/* About the studio: a navy band echoing the header, with what every app promises. */
+.about {
+  margin-top: 56px;
+  padding: 44px 0 48px;
+  color: #e9ecfa;
+  background:
+    linear-gradient(100deg, rgba(52, 195, 230, 0.22), rgba(125, 108, 240, 0.2) 40%, rgba(212, 87, 179, 0.18) 62%, rgba(236, 106, 90, 0.2) 82%, rgba(246, 196, 69, 0.16)),
+    var(--night);
+  border-top: 4px solid;
+  border-bottom: 4px solid;
+  border-image: var(--tiles) 1;
+}
+.about .wrap { max-width: 1080px; }
+.about h2 { font-size: 26px; margin: 0 0 12px; color: #fff; }
+.about .lede { max-width: 760px; margin: 0 0 24px; color: #c9cfea; font-size: 18px; }
+.promises { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 14px; }
+.promises li { padding: 16px 18px; border-radius: 14px; background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.12); color: #c9cfea; font-size: 16px; }
+.promises strong { display: block; margin-bottom: 4px; color: #fff; font-size: 17px; }
+.promises strong::before { content: "✓"; margin-right: 8px; color: var(--cyan); }
 
-footer { margin-top: 36px; padding: 20px 16px 48px; color: var(--muted); font-size: 14px; border-top: 2px solid; border-image: var(--tiles) 1; }
+/* Contact: help with an app, and business and press. */
+.contact { max-width: 1080px; margin-top: 44px; }
+.contact h2 { font-size: 21px; margin: 0 0 14px; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px; }
+.box { padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.box h3 { margin: 0 0 6px; font-size: 18px; }
+.box p { margin: 0 0 8px; color: var(--muted); overflow-wrap: anywhere; }
+.box p:last-child { margin-bottom: 0; }
+.box .list { line-height: 1.9; }
+
+footer { margin-top: 48px; padding: 22px 0 48px; color: var(--muted); font-size: 14px; border-top: 2px solid; border-image: var(--tiles) 1; }
+footer .wrap { max-width: 1080px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+footer a { color: var(--muted); }
 
 @media (max-width: 599px) {
   .top { flex-direction: column; text-align: center; padding-top: 8px; }
   .mark { width: 240px; }
 }
 
-@media (max-width: 520px) {
-  .app { flex-direction: column; align-items: flex-start; }
-}
+

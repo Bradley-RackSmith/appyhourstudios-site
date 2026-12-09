@@ -11,7 +11,7 @@ anything private here: personal email addresses, keys, tokens, unreleased plans.
 
 | Path | What it is |
 | --- | --- |
-| `index.html`, `studio.css`, `assets/` | The studio home page and its logo, icons and link-preview image |
+| `index.html`, `studio.css`, `assets/` | The studio home page and its logo, icons, link-preview image and card banners (`assets/cards/`) |
 | `favicon.ico`, `site.webmanifest`, `404.html`, `CNAME`, `.nojekyll` | Site-wide files (`CNAME` holds the domain: don't change it) |
 | `app-ads.txt` | AdMob's authorised-seller line for the games (publisher pub-6074507773310432). Google crawls it from the developer website in each App Store listing: keep it at the site root, unchanged unless AdMob says so. |
 | `reroute/` | ReRoute Racing: home, support, privacy, press kit, `assets/` |
@@ -36,9 +36,14 @@ Each app's pages keep their own look, inside one shared frame:
 - **Titles:** `<App name>` on the home page, then `Support · <App>`, `Privacy Policy · <App>`, `Press kit · <App>`.
 - **Support pages** open with the support address and what to include (iPhone model, and what
   happened). **Privacy pages** show `Last updated: <date>.` under the heading.
-- **Studio home:** apps are grouped under **Games** and **Fitness**, each card with a status tag
-  (`.status.live` "On the App Store" or `.status.soon` "Coming soon"; switch it on release day). The
-  Contact list follows the same order as the cards.
+- **Studio home:** apps are grouped under **Games** and **Fitness**, two cards across on wide screens
+  (live apps first, then Coming soon; a lone card spans the row). Each card has a banner from
+  `assets/cards/<app>.webp` (640×336, cut from the app's link-preview image), a status tag
+  (`.status.live` "On the App Store" or `.status.soon` "Coming soon"), and on live apps an "App Store ↗"
+  link. On release day: switch the tag, add the App Store link, and move the card up with the live ones.
+  Below the cards: **About the studio** (the promises every app keeps: free to download, no account,
+  progress on your phone, no analytics; keep them true for every new app), then **Contact** (links to
+  each app's Support page, and bw@appyhourstudios.com for business and press).
 - A new app copies this frame: the `.crumbs` CSS block at the end of any app's `style.css`, the header, the footer.
 
 The studio page takes its colours from the logo art
