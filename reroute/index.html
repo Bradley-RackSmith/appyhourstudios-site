@@ -20,13 +20,13 @@
   <meta name="apple-itunes-app" content="app-id=6823626354">
   <meta property="og:title" content="ReRoute Racing: Race Any Road">
   <meta property="og:description" content="Real racetracks, city circuits, hill climbs, and the streets outside your door. No ads, nothing that buys speed.">
-  <link rel="icon" href="assets/icon.png">
+  <link rel="icon" href="assets/favicon.png">
   <link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
   <header class="top">
     <div class="wrap">
-      <div class="crumbs"><a class="studio" href="../" title="Appy Hour Studios" aria-label="Appy Hour Studios home"><img src="../assets/appy-hour-mark-72.webp?v=2" alt="" width="48" height="72"></a><a class="brand" href="./"><img src="assets/icon.png" alt="">ReRoute Racing</a></div>
+      <div class="crumbs"><a class="studio" href="../" title="Appy Hour Studios" aria-label="Appy Hour Studios home"><img src="../assets/appy-hour-mark-72.webp?v=2" alt="" width="48" height="72"></a><a class="brand" href="./"><img src="assets/icon-112.webp" alt="">ReRoute Racing</a></div>
       <nav class="nav">
         <a href="#video" class="hide-sm">Video</a>
         <a href="#tracks" class="hide-sm">Tracks</a>
@@ -40,9 +40,13 @@
 
   <div class="hero">
     <!-- The App Store header loop: Paris, past the Eiffel Tower (silent). -->
-    <video class="hero-video" src="assets/hero.mp4" poster="assets/hero.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+    <!-- Phones get a lighter copy of the loop (960 wide, about a quarter of the size); it plays under the dark scrim. -->
+    <video class="hero-video" poster="assets/hero.jpg" autoplay muted loop playsinline aria-hidden="true">
+      <source src="assets/hero-phone.mp4" type="video/mp4" media="(max-width: 760px)">
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
     <div class="wrap">
-      <img class="icon" src="assets/icon.png" alt="ReRoute Racing app icon">
+      <img class="icon" src="assets/icon-256.webp" alt="ReRoute Racing app icon">
       <h1>Race <em>any</em> road.</h1>
       <p class="lede">Real racetracks, city circuits past their landmarks, mountain climbs above the clouds, and the streets outside your door, all turned into tracks for iPhone.</p>
       <div class="actions">
@@ -252,7 +256,7 @@
   <div class="checker"></div>
   <section class="get" id="download" aria-labelledby="get-title">
     <div class="wrap">
-      <img class="get-icon" src="assets/icon.png" alt="" width="96" height="96" loading="lazy">
+      <img class="get-icon" src="assets/icon-256.webp" alt="" width="96" height="96" loading="lazy">
       <h2 id="get-title">Your next race starts outside.</h2>
       <p class="get-lede">Race the famous circuits and mountain climbs, or turn the streets outside your door into a track.</p>
       <a class="store-badge" href="https://apps.apple.com/app/id6823626354"><img src="../assets/app-store-badge.svg" alt="Download on the App Store" width="168" height="56"></a>

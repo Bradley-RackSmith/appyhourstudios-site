@@ -14,7 +14,7 @@ anything private here: personal email addresses, keys, tokens, unreleased plans.
 | `index.html`, `studio.css`, `assets/` | The studio home page and its logo, icons, link-preview image and card banners (`assets/cards/`) |
 | `favicon.ico`, `site.webmanifest`, `404.html`, `CNAME`, `.nojekyll`, `robots.txt`, `sitemap.xml` | Site-wide files (`CNAME` holds the domain: don't change it) |
 | `app-ads.txt` | AdMob's authorised-seller line for the games (publisher pub-6074507773310432). Google crawls it from the developer website in each App Store listing: keep it at the site root, unchanged unless AdMob says so. |
-| `reroute/` | ReRoute Racing: home, support, privacy, press kit, `assets/` (`shots/` and `press/` are the store frames from the game's `web.ps1`; `screens/` are clean captures from its `store/raw/`, captioned on the page) |
+| `reroute/` | ReRoute Racing: home, support, privacy, press kit, `assets/` (`shots/`, `press/` and `hero.mp4` come from the game's `web.ps1`; `hero-phone.mp4` is a 960-wide copy of `hero.mp4` for phones (ffmpeg, CRF 30): remake it when `hero.mp4` changes; `screens/` are clean captures from its `store/raw/`, captioned on the page) |
 | `reroute/remote-settings.json` | **Read by the live ReRoute app at launch** (map services on, slow or off; busy message). A broken file affects every player: keep it valid JSON and change it only on purpose. |
 | `racksmith/` | RackSmith Fitness: home, support, privacy, press kit (`press.html`, files in `press/`) |
 | `racksmith/fonts/` | Teko (headings) and Inter (text), Latin sets from Google Fonts, with their `OFL-*.txt` licences: keep them together |
@@ -24,6 +24,9 @@ anything private here: personal email addresses, keys, tokens, unreleased plans.
 | `honeyspell/` | Honeyspell: Word Hive Puzzle: home, support, privacy, `assets/` (icon, screenshots from the raw simulator shots in `~/dev/honeyspell/build/raw`, link preview cut from `docs/store/header-and-search/`) |
 | `spellbrew/` | Spellbrew: Word Sort Puzzle: home, support and privacy, `assets/` (icon and favicon from `~/dev/spellbrew`'s app icon, link preview drawn from it; screenshots are web copies of the App Store frames in `~/dev/spellbrew/docs/store/`). AdMob ads, so its privacy policy follows Honeyspell's. Its home page follows Skyfill's layout (daily section, how-it-plays cards, a themed list, Made for everyone, FAQ). App Store Apple ID 6841701589. |
 | `beeplings/` | Beeplings: Robot Learning (kids' learning game, ages 2-6): home, support, privacy, `assets/` (icon and favicon from `~/dev/beeplings`; screenshots captured from the simulator with its debug launch arguments, link preview drawn from three of them). Its privacy policy is the Kids-category one: no data collected, no ads. |
+
+App icons on pages are WebP copies of each app's `icon.png`: `icon-112.webp` (top bar, studio cards) and `icon-256.webp`
+(hero, closing band). Remake them when an icon changes; `icon.png` stays for the press kit and apple-touch-icon.
 
 Each app's pages keep their own look, inside one shared frame:
 
