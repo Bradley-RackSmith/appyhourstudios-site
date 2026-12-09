@@ -17,7 +17,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Beeplings. Build robot friends, learn without words: the town, the workshop and a reef game on three iPhones.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <header class="top">
@@ -50,54 +50,111 @@
     </div>
   </div>
 
-  <div class="shots" aria-label="Screenshots">
-    <img src="assets/shot-town.jpg" width="506" height="1100" loading="lazy" alt="The robots' town: a crowd of finished robots with balloons, a kite and a sandcastle the child has earned">
-    <img src="assets/shot-build.jpg" width="506" height="1100" loading="lazy" alt="Build: drag shapes onto the dashed outline of a robot on the blueprint">
-    <img src="assets/shot-paint.jpg" width="506" height="1100" loading="lazy" alt="Paint: a picture card shows the finished robot, and the body glows ready for green paint">
-    <img src="assets/shot-code.jpg" width="506" height="1100" loading="lazy" alt="Code: lay arrow cards to walk the robot past the stars to its charging pad">
-    <img src="assets/shot-rover.jpg" width="506" height="1100" loading="lazy" alt="Rover Run on the Moon Base: program the moon rover to reach its rocket">
-    <img src="assets/shot-fish.jpg" width="506" height="1100" loading="lazy" alt="Feed the Fish in the Coral Reef: the fish asks for three, shown as a number and three dots">
-    <img src="assets/shot-eggs.jpg" width="506" height="1100" loading="lazy" alt="Egg Hatch in Dino Park: drag each egg to the nest with the matching shape">
-    <img src="assets/shot-toybox.jpg" width="506" height="1100" loading="lazy" alt="The toy box: eight games across Toy Town, Moon Base, Coral Reef and Dino Park">
-  </div>
+  <!-- Four screenshots up front, the rest one tap away. -->
+  <section class="gallery" aria-label="Screenshots">
+    <div class="wrap">
+      <div class="shots">
+        <img src="assets/shot-town.jpg" width="506" height="1100" loading="lazy" alt="The robots' town: a crowd of finished robots with balloons, a kite and a sandcastle the child has earned">
+        <img src="assets/shot-build.jpg" width="506" height="1100" loading="lazy" alt="Build: drag shapes onto the dashed outline of a robot on the blueprint">
+        <img src="assets/shot-paint.jpg" width="506" height="1100" loading="lazy" alt="Paint: a picture card shows the finished robot, and the body glows ready for green paint">
+        <img src="assets/shot-code.jpg" width="506" height="1100" loading="lazy" alt="Code: lay arrow cards to walk the robot past the stars to its charging pad">
+      </div>
+      <details class="more-shots">
+        <summary>More screenshots</summary>
+        <div class="shots">
+          <img src="assets/shot-rover.jpg" width="506" height="1100" loading="lazy" alt="Rover Run on the Moon Base: program the moon rover to reach its rocket">
+          <img src="assets/shot-fish.jpg" width="506" height="1100" loading="lazy" alt="Feed the Fish in the Coral Reef: the fish asks for three, shown as a number and three dots">
+          <img src="assets/shot-eggs.jpg" width="506" height="1100" loading="lazy" alt="Egg Hatch in Dino Park: drag each egg to the nest with the matching shape">
+          <img src="assets/shot-toybox.jpg" width="506" height="1100" loading="lazy" alt="The toy box: eight games across Toy Town, Moon Base, Coral Reef and Dino Park">
+        </div>
+      </details>
+    </div>
+  </section>
 
   <section id="play" class="alt">
     <div class="wrap">
-      <h2>Four stations, four skills</h2>
-      <p>Every robot goes down the workshop line. Each station grows with your child, from first taps to real puzzles.</p>
-      <div class="grid">
-        <div class="card"><div class="kicker">Build · Shapes</div><h3>Fit the parts</h3><p>Drag circles, squares, stars and hexagons onto the robot's outline. Later: look-alike shapes, pieces of the wrong size, pieces to turn the right way up, and building from a shadow.</p></div>
-        <div class="card"><div class="kicker">Paint · Colors</div><h3>Match the picture</h3><p>A picture card shows the finished robot, and the part to paint glows in the color it needs. Later: close shades, then mixing paint (red and yellow make orange).</p></div>
-        <div class="card"><div class="kicker">Charge · Counting</div><h3>Power it up</h3><p>Tap batteries into the meter one by one, then pick the pack that matches a number. Later: numbers to 20, "how many more?", and adding two packs.</p></div>
-        <div class="card"><div class="kicker">Code · First coding</div><h3>Plan the path</h3><p>Lay arrow cards to walk the robot to its charging pad, press Go, and fix the route if it bumps into something. Later: a repeat card, and finding the bug in a program.</p></div>
+      <div class="intro">
+        <h2>Four stations, four skills</h2>
+        <p>Every robot goes down the workshop line. Each station grows with your child, from first taps to real puzzles.</p>
       </div>
-      <p class="small" style="margin-top:22px">Then press the big power button, pick a sticker, and the new friend rolls into town to wander, beep and dance with the others.</p>
+
+      <div class="spot">
+        <div class="phone"><img src="assets/screen-paint.webp" width="600" height="1304" loading="lazy" alt="The Paint station: a picture card shows the finished robot, and its body glows ready for green paint"></div>
+        <div class="spot-copy">
+          <div class="kicker">Build · Paint · Shapes and colors</div>
+          <h3>Fit the parts, then match the picture</h3>
+          <p>Drag circles, squares, stars and hexagons onto the robot's outline. Then a picture card shows the finished robot, and the part to paint glows in the color it needs.</p>
+          <ul class="points">
+            <li><strong>Later in Build:</strong> look-alike shapes, pieces of the wrong size, pieces to turn the right way up, and building from a shadow.</li>
+            <li><strong>Later in Paint:</strong> close shades, then mixing paint (red and yellow make orange).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="spot flip">
+        <div class="phone"><img src="assets/screen-code.webp" width="600" height="1304" loading="lazy" alt="The Code station at a later level: arrow cards laid out to plan the robot's path to its charging pad"></div>
+        <div class="spot-copy">
+          <div class="kicker">Charge · Code · Counting and first coding</div>
+          <h3>Power it up, then plan the path</h3>
+          <p>Tap batteries into the meter one by one. Then lay arrow cards to walk the robot to its charging pad, press Go, and fix the route if it bumps into something.</p>
+          <ul class="points">
+            <li><strong>Charge:</strong> pick the pack that matches a number. Later: numbers to 20, "how many more?", and adding two packs.</li>
+            <li><strong>Later in Code:</strong> a repeat card, and finding the bug in a program.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="spot">
+        <div class="phone"><img src="assets/screen-town.webp" width="600" height="1304" loading="lazy" alt="The robots' town: a crowd of finished robots with balloons, a kite and a sandcastle the child has earned"></div>
+        <div class="spot-copy">
+          <div class="kicker">Wake up · Town</div>
+          <h3>A new friend rolls into town</h3>
+          <p>Press the big power button, pick a sticker, and the new robot rolls into town to wander, beep and dance with the others.</p>
+          <ul class="points">
+            <li><strong>Treasures:</strong> every finished robot and game earns one for the town: a kite, a slide, a moon buggy, a lighthouse.</li>
+            <li><strong>A gift box</strong> waits in town once a day, with no streaks to keep.</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="games">
     <div class="wrap">
-      <h2>Two games in every world</h2>
-      <p>Between builds, the toy box in town has games that grow with your child too. Each world brings two of its own.</p>
-      <div class="grid">
-        <div class="card"><div class="kicker">Toy Town · Sorting and numbers</div><h3>Robot Jobs and Robot Parade</h3><p>Deliver crates to the right houses, then line the robots up by number for a parade.</p></div>
-        <div class="card"><div class="kicker">Moon Base · Counting and coding</div><h3>Countdown Launch and Rover Run</h3><p>Count down to blast-off: from 3, 2, 1 at first, and later all the way from 20. Then lay arrow cards to steer a moon rover to its rocket.</p></div>
-        <div class="card"><div class="kicker">Coral Reef · Patterns and counting</div><h3>Bubble Patterns and Feed the Fish</h3><p>What comes next? From red, blue, red, blue to colors and shapes together. Then feed a hungry fish exactly as many pellets as it asks for.</p></div>
-        <div class="card"><div class="kicker">Dino Park · Size and shapes</div><h3>Fossil Dig and Egg Hatch</h3><p>Dig up dinosaur bones and line them up from biggest to smallest. Then match each egg to its nest and watch a baby dino hatch.</p></div>
+      <div class="intro">
+        <h2>Two games in every world</h2>
+        <p>Between builds, the toy box in town has games that grow with your child too. Each world brings two of its own.</p>
       </div>
-      <p class="small" style="margin-top:22px">Every finished robot and game earns a treasure for the child's town: a kite, a slide, a moon buggy, a lighthouse. A gift box waits there once a day, with no streaks to keep.</p>
+      <div class="features two">
+        <div><div class="kicker">Toy Town · Sorting and numbers</div><h3>Robot Jobs and Robot Parade</h3><p>Deliver crates to the right houses, then line the robots up by number for a parade.</p></div>
+        <div><div class="kicker">Moon Base · Counting and coding</div><h3>Countdown Launch and Rover Run</h3><p>Count down to blast-off: from 3, 2, 1 at first, and later all the way from 20. Then lay arrow cards to steer a moon rover to its rocket.</p></div>
+        <div><div class="kicker">Coral Reef · Patterns and counting</div><h3>Bubble Patterns and Feed the Fish</h3><p>What comes next? From red, blue, red, blue to colors and shapes together. Then feed a hungry fish exactly as many pellets as it asks for.</p></div>
+        <div><div class="kicker">Dino Park · Size and shapes</div><h3>Fossil Dig and Egg Hatch</h3><p>Dig up dinosaur bones and line them up from biggest to smallest. Then match each egg to its nest and watch a baby dino hatch.</p></div>
+      </div>
     </div>
   </section>
 
   <section id="parents" class="alt">
     <div class="wrap">
-      <h2>Made for parents, too</h2>
-      <p>Everything for grown-ups sits behind a quick multiplication question, out of small hands' reach.</p>
-      <div class="grid">
-        <div class="card"><div class="kicker">Adapts</div><h3>Right level, every time</h3><p>Pick your child's age to start. Each skill steps up when it's easy and eases off when it's hard. There's no way to fail.</p></div>
-        <div class="card"><div class="kicker">Calm</div><h3>Recharge Time</h3><p>Set a play limit of 10 to 30 minutes. When it's up, the robots plug in and fall asleep to a lullaby.</p></div>
-        <div class="card"><div class="kicker">Private</div><h3>Nothing leaves the device</h3><p>No accounts, no ads, no analytics. Progress stays on your iPhone or iPad.</p></div>
-        <div class="card"><div class="kicker">Fair</div><h3>Try before you buy</h3><p>Toy Town, its 12 robots, Robot Jobs and Robot Parade are free. Moon Base, Coral Reef and Dino Park each add 12 robots and two games of their own: one-time purchases, shared with Family Sharing.</p></div>
+      <div class="intro">
+        <h2>Made for parents, too</h2>
+        <p>Everything for grown-ups sits behind a quick multiplication question, out of small hands' reach.</p>
+      </div>
+      <div class="pledge">
+        <div class="kicker">Private</div>
+        <h3>Nothing leaves the device</h3>
+        <ul>
+          <li>No ads</li>
+          <li>No tracking or analytics</li>
+          <li>No accounts</li>
+          <li>No chat</li>
+        </ul>
+        <p>Progress stays on your iPhone or iPad. Read the <a href="privacy.html">privacy policy</a>.</p>
+      </div>
+      <div class="features">
+        <div><div class="kicker">Adapts</div><h3>Right level, every time</h3><p>Pick your child's age to start. Each skill steps up when it's easy and eases off when it's hard. There's no way to fail.</p></div>
+        <div><div class="kicker">Calm</div><h3>Recharge Time</h3><p>Set a play limit of 10 to 30 minutes. When it's up, the robots plug in and fall asleep to a lullaby.</p></div>
+        <div><div class="kicker">Fair</div><h3>Try before you buy</h3><p>Toy Town, its 12 robots, Robot Jobs and Robot Parade are free. Moon Base, Coral Reef and Dino Park each add 12 robots and two games of their own: one-time purchases, shared with Family Sharing.</p></div>
       </div>
     </div>
   </section>

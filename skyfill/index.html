@@ -18,15 +18,15 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/icon.png">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <header class="top">
     <div class="wrap">
       <div class="crumbs"><a class="studio" href="../" title="Appy Hour Studios" aria-label="Appy Hour Studios home"><img src="../assets/appy-hour-mark-72.webp?v=2" alt="" width="48" height="72"></a><a class="brand" href="./"><img src="assets/icon.png" alt="">Skyfill Squares</a></div>
       <nav class="nav">
-        <a href="#daily" class="hide-sm">Daily Sky</a>
         <a href="#play" class="hide-sm">How it plays</a>
+        <a href="#daily" class="hide-sm">Daily Sky</a>
         <a href="#faq">FAQ</a>
         <a href="support.html">Support</a>
       </nav>
@@ -45,57 +45,106 @@
     </div>
   </div>
 
-  <div class="shots" aria-label="Screenshots">
-    <img src="assets/shot-daily.jpg" width="506" height="1100" loading="lazy" alt="A new sky every night: the Daily Sky with its move counter and a Star Chain">
-    <img src="assets/shot-streak.jpg" width="506" height="1100" loading="lazy" alt="Keep your streak glowing: three stars, a 14-day streak and its reward">
-    <img src="assets/shot-light.jpg" width="506" height="1100" loading="lazy" alt="Light up the constellation: stars on the board glowing gold">
-    <img src="assets/shot-chain.jpg" width="506" height="1100" loading="lazy" alt="Chain the stars together: a Star Chain times five">
-    <img src="assets/shot-shine.jpg" width="506" height="1100" loading="lazy" alt="Watch your sky shine: the Teacup constellation flares when its last star lights">
-    <img src="assets/shot-missions.jpg" width="506" height="1100" loading="lazy" alt="Three new missions every day">
-    <img src="assets/shot-meteor.jpg" width="506" height="1100" loading="lazy" alt="Beware the meteor shower: glowing rings show where rocks will land">
-    <img src="assets/shot-map.jpg" width="506" height="1100" loading="lazy" alt="120 levels across twelve constellations: the Star Map with star chests ready to open">
-    <img src="assets/shot-atlas.jpg" width="506" height="1100" loading="lazy" alt="Collect every star story: the Sky Atlas">
-    <img src="assets/shot-styles.jpg" width="506" height="1100" loading="lazy" alt="Make the sky your own: the Styles shop">
-  </div>
-
-  <section id="daily">
+  <!-- Four store screenshots up front, the rest one tap away. -->
+  <section class="gallery" aria-label="Screenshots">
     <div class="wrap">
-      <h2>A new sky every night</h2>
-      <p>Something to come back for, every day.</p>
-      <div class="grid">
-        <div class="card"><div class="kicker">Daily Sky</div><h3>One puzzle a day</h3><p>A fresh constellation puzzle every night. Light it within the move limit and earn up to three stars, then try again for more.</p></div>
-        <div class="card"><div class="kicker">Streaks</div><h3>Keep it glowing</h3><p>Play each day to grow your streak, with rewards at 3, 7, 14 and 30 days. Miss a day and a Streak Shield covers it. A free one arrives every week.</p></div>
-        <div class="card"><div class="kicker">Missions</div><h3>Three a day</h3><p>From easy to tricky: make a star chain, set off a Supernova, clear meteor rocks. Each pays coins, and finishing all three pays a bonus.</p></div>
-        <div class="card"><div class="kicker">Star Festival</div><h3>A new event each week</h3><p>One constellation is featured each week. Light its stars anywhere for coins, a Star Bomb and a sky you can only win in the festival.</p></div>
-        <div class="card"><div class="kicker">Game Center</div><h3>Leaderboards and achievements</h3><p>Compare your best Classic score, your longest streak and your Journey stars with friends, and collect eight achievements.</p></div>
-        <div class="card"><div class="kicker">Reminders</div><h3>Only if you want them</h3><p>Turn on a gentle nudge when the new sky is up, at most two a day. You can switch them off any time in Settings.</p></div>
+      <div class="shots">
+        <img src="assets/shot-light.jpg" width="506" height="1100" loading="lazy" alt="Light up the constellation: stars on the board glowing gold">
+        <img src="assets/shot-daily.jpg" width="506" height="1100" loading="lazy" alt="A new sky every night: the Daily Sky with its move counter and a Star Chain">
+        <img src="assets/shot-chain.jpg" width="506" height="1100" loading="lazy" alt="Chain the stars together: a Star Chain times five">
+        <img src="assets/shot-map.jpg" width="506" height="1100" loading="lazy" alt="120 levels across twelve constellations: the Star Map with star chests ready to open">
+      </div>
+      <details class="more-shots">
+        <summary>More screenshots</summary>
+        <div class="shots">
+          <img src="assets/shot-shine.jpg" width="506" height="1100" loading="lazy" alt="Watch your sky shine: the Teacup constellation flares when its last star lights">
+          <img src="assets/shot-streak.jpg" width="506" height="1100" loading="lazy" alt="Keep your streak glowing: three stars, a 14-day streak and its reward">
+          <img src="assets/shot-missions.jpg" width="506" height="1100" loading="lazy" alt="Three new missions every day">
+          <img src="assets/shot-meteor.jpg" width="506" height="1100" loading="lazy" alt="Beware the meteor shower: glowing rings show where rocks will land">
+          <img src="assets/shot-atlas.jpg" width="506" height="1100" loading="lazy" alt="Collect every star story: the Sky Atlas">
+          <img src="assets/shot-styles.jpg" width="506" height="1100" loading="lazy" alt="Make the sky your own: the Styles shop">
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="play">
+    <div class="wrap">
+      <div class="intro">
+        <h2>Easy to learn, with a sky full of surprises</h2>
+        <p>Place pieces, fill lines, clear the board. Then the stars come out.</p>
+      </div>
+
+      <div class="spot">
+        <div class="phone"><img src="assets/screen-shine.webp" width="600" height="1304" loading="lazy" alt="The Teacup constellation flaring gold as its last star lights"></div>
+        <div class="spot-copy">
+          <div class="kicker">Constellations</div>
+          <h3>Light every star, and watch it flare</h3>
+          <p>A constellation is drawn across every board. Clear a line through a star's square and it lights up gold. Light them all and the whole constellation flares across the sky.</p>
+          <ul class="points">
+            <li><strong>Star Chains:</strong> light a star joined to the last one and the chain grows, scoring more each time.</li>
+            <li><strong>Comets:</strong> every clear charges one. Drop it to wipe a whole row and column.</li>
+            <li><strong>Supernovas:</strong> clear a line all of one color for double points.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="spot flip">
+        <div class="phone"><img src="assets/screen-map.webp" width="600" height="1304" loading="lazy" alt="The Star Map: The Paper Boat constellation, levels 81 to 90"></div>
+        <div class="spot-copy">
+          <div class="kicker">Journey</div>
+          <h3>120 levels, twelve constellations</h3>
+          <p>Light stars, free crystals, collect colors and set off Supernovas to earn up to three stars a level. Every 30 stars opens a star chest.</p>
+          <ul class="points">
+            <li><strong>Twelve original stories:</strong> each finished constellation adds its tale to your Sky Atlas.</li>
+            <li><strong>Classic:</strong> endless play for your best score. Each constellation you complete pays a bonus, and the next one rises.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="spot">
+        <div class="phone"><img src="assets/screen-styles.webp" width="600" height="1304" loading="lazy" alt="The Styles shop: skies, blocks and boards to buy with coins"></div>
+        <div class="spot-copy">
+          <div class="kicker">Styles</div>
+          <h3>Make the sky your own</h3>
+          <p>Spend the coins you earn on new looks: skies from rippling auroras to the Milky Way, blocks from cut gems to tiny ringed planets, and boards of brass, driftwood and ice.</p>
+          <ul class="points">
+            <li><strong>My Constellation:</strong> buy stars, place them, join them with lines and give it a name. Then watch it rise in Classic.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="features">
+        <div><div class="kicker">Meteor showers</div><h3>Watch the sky</h3><p>Glowing rings warn where rocks will land next turn. Cover those squares first, or let them fall and clear the rocks for bonus points.</p></div>
+        <div><div class="kicker">Spins</div><h3>Turn a piece</h3><p>Tap a piece to turn it a quarter turn. Three free spins each game, and one more for every constellation you complete.</p></div>
+        <div><div class="kicker">Pause any time</div><h3>Your game waits</h3><p>Have to stop? Your Classic game waits for you, right where you left it.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="alt" id="play">
+  <section class="alt" id="daily">
     <div class="wrap">
-      <h2>Easy to learn, with a sky full of surprises</h2>
-      <p>Place pieces, fill lines, clear the board. Then the stars come out.</p>
-      <div class="grid">
-        <div class="card"><div class="kicker">Constellations</div><h3>Light every star</h3><p>A constellation is drawn across the board. Clear a line through a star's square and it lights up gold. Light them all and the whole constellation flares.</p></div>
-        <div class="card"><div class="kicker">Star chains</div><h3>Trace the shape</h3><p>Light a star joined to the last one you lit and your Star Chain grows. Longer chains score more and charge your Comet.</p></div>
-        <div class="card"><div class="kicker">Meteor showers</div><h3>Watch the sky</h3><p>Glowing rings warn where rocks will land next turn. Cover those squares first, or let them fall and clear the rocks for bonus points.</p></div>
-        <div class="card"><div class="kicker">Spins</div><h3>Turn a piece</h3><p>Tap a piece to turn it a quarter turn. Three free spins each game, and one more for every constellation you complete.</p></div>
-        <div class="card"><div class="kicker">Comets</div><h3>Wipe a row and column</h3><p>Every clear charges the Comet. When it's ready, drop it on any square to clear its whole row and column.</p></div>
-        <div class="card"><div class="kicker">Supernovas</div><h3>Match the colors</h3><p>Clear a line all of one color for a Supernova worth double.</p></div>
-        <div class="card"><div class="kicker">Journey</div><h3>Level after level</h3><p>120 levels: light stars, free crystals, collect colors, build chains and set off Supernovas to earn up to three stars a level. Every 30 stars opens a star chest, and each finished constellation unlocks its story in your Sky Atlas.</p></div>
-        <div class="card"><div class="kicker">Classic</div><h3>Endless play</h3><p>Chase your best score. Each constellation you complete pays a bonus, and the next one rises. Have to stop? Your game waits for you.</p></div>
-        <div class="card"><div class="kicker">Styles</div><h3>Make it yours</h3><p>Spend your coins on new looks: skies from rippling auroras to the Milky Way, blocks from cut gems to tiny ringed planets, and boards of brass, driftwood and ice.</p></div>
-        <div class="card"><div class="kicker">My Constellation</div><h3>Draw your own</h3><p>Buy stars with your coins, place them, join them with lines and give your constellation a name. Then watch it rise in Classic.</p></div>
+      <div class="intro">
+        <h2>A new sky every night</h2>
+        <p>Something to come back for, every day.</p>
+      </div>
+      <div class="features">
+        <div><div class="kicker">Daily Sky</div><h3>One puzzle a day</h3><p>A fresh constellation puzzle every night. Light it within the move limit and earn up to three stars, then try again for more.</p></div>
+        <div><div class="kicker">Streaks</div><h3>Keep it glowing</h3><p>Play each day to grow your streak, with rewards at 3, 7, 14 and 30 days. Miss a day and a Streak Shield covers it. A free one arrives every week.</p></div>
+        <div><div class="kicker">Missions</div><h3>Three a day</h3><p>From easy to tricky: make a star chain, set off a Supernova, clear meteor rocks. Each pays coins, and finishing all three pays a bonus.</p></div>
+        <div><div class="kicker">Star Festival</div><h3>A new event each week</h3><p>One constellation is featured each week. Light its stars anywhere for coins, a Star Bomb and a sky you can only win in the festival.</p></div>
+        <div><div class="kicker">Game Center</div><h3>Leaderboards and achievements</h3><p>Compare your best Classic score, your longest streak and your Journey stars with friends, and collect eight achievements.</p></div>
+        <div><div class="kicker">Reminders</div><h3>Only if you want them</h3><p>Turn on a gentle nudge when the new sky is up, at most two a day. You can switch them off any time in Settings.</p></div>
       </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <h2>Twelve constellations, twelve stories</h2>
-      <p>All of them original, drawn for the game, across 120 Journey levels. Finish one and its story joins your Sky Atlas, and each one takes its turn in the Daily Sky and the Star Festival.</p>
+      <div class="intro">
+        <h2>Twelve constellations, twelve stories</h2>
+        <p>All of them original, drawn for the game, across 120 Journey levels. Finish one and its story joins your Sky Atlas, and each one takes its turn in the Daily Sky and the Star Festival.</p>
+      </div>
       <ul class="stars">
         <li><strong>The Lantern</strong><span>Hung in the sky so no ship is lost at night.</span></li>
         <li><strong>The Kite</strong><span>Its string broke, and the wind tied it to the stars.</span></li>
@@ -115,7 +164,7 @@
 
   <section class="alt">
     <div class="wrap">
-      <h2>Made for everyone</h2>
+      <div class="intro"><h2>Made for everyone</h2></div>
       <div class="grid">
         <div class="card"><div class="kicker">Clear to see</div><h3>Symbols as well as colors</h3><p>Every color has its own symbol (star, moon, heart, gem, leaf, drop), so you never need to tell colors apart.</p></div>
         <div class="card"><div class="kicker">At your pace</div><h3>No timers</h3><p>Think as long as you like. A short walkthrough shows you the basics, and tips appear the first time you meet something new.</p></div>

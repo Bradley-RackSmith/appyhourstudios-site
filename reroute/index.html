@@ -12,7 +12,7 @@
   <meta property="og:description" content="Real racetracks, city circuits, hill climbs, and the streets outside your door. No ads, nothing that buys speed.">
   <meta property="og:image" content="https://appyhourstudios.com/reroute/assets/hero.jpg">
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
   <header class="top">
@@ -68,31 +68,46 @@
 
   <section class="alt" id="video">
     <div class="wrap">
-      <h2>See it in action</h2>
-      <p>Thirty seconds of real roads, from the Corkscrew to the finish line. Tap to play, with the game's own ReRoute FM.</p>
+      <div class="intro">
+        <h2>See it in action</h2>
+        <p>Thirty seconds of real roads, from the Corkscrew to the finish line. Tap to play, with the game's own ReRoute FM.</p>
+      </div>
       <video class="preview" src="assets/preview.mp4" poster="assets/preview.jpg" controls preload="none" playsinline width="1920" height="886"></video>
     </div>
   </section>
 
-  <section>
+  <section id="roads">
     <div class="wrap">
-      <h2>Every road is a track</h2>
-      <p>Pick a famous circuit, or make your own from the real map. The game builds the road, its hills, the buildings beside it, and the corners ahead.</p>
-      <div class="grid">
-        <div class="card"><div class="kicker">Famous Circuits</div><h3>21 tracks, ready to race</h3><p>Real racetracks with their grandstands, gravel traps, tire walls and named corners. Three legendary hill climbs. Ten cities past their landmarks. They ship with the game and work offline.</p></div>
-        <div class="card"><div class="kicker">Your roads</div><h3>Draw a course</h3><p>Tap roads or starred places on a map, or search for one, and the game follows the real roads between them: from place to place, or in laps. Or get a random circuit on nearby streets.</p></div>
-        <div class="card"><div class="kicker">Beat the clock</div><h3>Trophies and ghosts</h3><p>Bronze to platinum on every track, set by an expert run. Race your own best lap as a ghost car, and take on a new Daily Track every day.</p></div>
-        <div class="card"><div class="kicker">Made for the phone</div><h3>Forgiving, fast, fair</h3><p>Walls slow you down but never end a run. Turn cards show every bend ahead. Steering assist on sharp corners, and full game controller support.</p></div>
-        <div class="card"><div class="kicker">Your streets</div><h3>Real places beside the road</h3><p>The schools, diners, gas stations, fire stations and motels on your route stand where the real ones are. Lighthouses and water towers rise on the horizon, and the sea runs out to the sky.</p></div>
-        <div class="card"><div class="kicker">Over and under</div><h3>Real bridges</h3><p>Your road climbs onto its real bridges and ramps, and passes under the overpasses that cross it, with the streets below at ground level.</p></div>
+      <div class="intro">
+        <h2>Every road is a track</h2>
+        <p>Pick a famous circuit, or make your own from the real map. The game builds the road, its hills, the buildings beside it, and the corners ahead.</p>
+      </div>
+      <div class="spot">
+        <a class="shot" href="assets/press/05-draw-your-own-course.png"><img src="assets/shots/05.jpg" width="1434" height="660" loading="lazy" alt="Draw your own course on the real map"></a>
+        <div class="spot-copy">
+          <div class="kicker">Your roads</div>
+          <h3>Draw a course on the real map</h3>
+          <p>Tap roads or starred places on a map, or search for one, and the game follows the real roads between them: from place to place, or in laps. Or get a random circuit on nearby streets.</p>
+          <ul class="points">
+            <li><strong>Real places beside the road.</strong> The schools, diners, gas stations, fire stations and motels on your route stand where the real ones are. Lighthouses and water towers rise on the horizon, and the sea runs out to the sky.</li>
+            <li><strong>Over and under.</strong> Your road climbs onto its real bridges and ramps, and passes under the overpasses that cross it, with the streets below at ground level.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="features">
+        <div><div class="kicker">Famous Circuits</div><h3>21 tracks, ready to race</h3><p>Real racetracks with their grandstands, gravel traps, tire walls and named corners. Three legendary hill climbs. Ten cities past their landmarks. They ship with the game and work offline.</p></div>
+        <div><div class="kicker">Beat the clock</div><h3>Trophies and ghosts</h3><p>Bronze to platinum on every track, set by an expert run. Race your own best lap as a ghost car, and take on a new Daily Track every day.</p></div>
+        <div><div class="kicker">Made for the phone</div><h3>Forgiving, fast, fair</h3><p>Walls slow you down but never end a run. Turn cards show every bend ahead. Steering assist on sharp corners, and full game controller support.</p></div>
       </div>
     </div>
   </section>
 
   <section class="alt" id="weather">
     <div class="wrap">
-      <h2>Any hour, any weather</h2>
-      <p>Pick the time of day and the weather on any course's card: morning, midday, sunset or night, in the clear, the rain or the fog.</p>
+      <div class="intro">
+        <h2>Any hour, any weather</h2>
+        <p>Pick the time of day and the weather on any course's card: morning, midday, sunset or night, in the clear, the rain or the fog.</p>
+      </div>
       <div class="pair">
         <figure class="feature">
           <a class="shot" href="assets/press/11-race-after-dark.png"><img src="assets/shots/11.jpg" width="1434" height="660" loading="lazy" alt="Race after dark: a city circuit at night, its towers and shop fronts lit"></a>
@@ -108,8 +123,10 @@
 
   <section id="tracks">
     <div class="wrap">
-      <h2>The track library</h2>
-      <p>Built from OpenStreetMap, with real elevation: the Corkscrew drops, the Eifel climbs, and the hill climbs rise past the treeline.</p>
+      <div class="intro">
+        <h2>The track library</h2>
+        <p>Built from OpenStreetMap, with real elevation: the Corkscrew drops, the Eifel climbs, and the hill climbs rise past the treeline.</p>
+      </div>
       <div class="tracks">
         <div>
           <h3>Racetracks</h3>
@@ -152,32 +169,38 @@
 
   <section class="alt" id="game-center">
     <div class="wrap">
-      <h2>Compete on Game Center</h2>
-      <p>Sign in to Game Center on your iPhone and your best times count against players everywhere.</p>
-      <div class="grid">
-        <div class="card"><div class="kicker">Leaderboards</div><h3>Every Famous Circuit</h3><p>Fastest laps on every racetrack and city circuit, the quickest runs on the hill climbs, and a fresh board for the Daily Track every day. Dry laps only, so everyone races on the same road.</p></div>
-        <div class="card"><div class="kicker">Achievements</div><h3>16 to earn</h3><p>From your first finish and first gold medal to drifting 5 km, finishing 25 races, building five courses of your own and racing in five different places.</p></div>
+      <div class="intro">
+        <h2>Compete on Game Center</h2>
+        <p>Sign in to Game Center on your iPhone and your best times count against players everywhere.</p>
+      </div>
+      <div class="features two">
+        <div><div class="kicker">Leaderboards</div><h3>Every Famous Circuit</h3><p>Fastest laps on every racetrack and city circuit, the quickest runs on the hill climbs, and a fresh board for the Daily Track every day. Dry laps only, so everyone races on the same road.</p></div>
+        <div><div class="kicker">Achievements</div><h3>16 to earn</h3><p>From your first finish and first gold medal to drifting 5 km, finishing 25 races, building five courses of your own and racing in five different places.</p></div>
       </div>
     </div>
   </section>
 
   <section id="garage">
     <div class="wrap">
-      <h2>Build your Garage</h2>
-      <p>Four cars, earned by racing. Upgrades come from credits you win on the track, never from a store.</p>
-      <div class="grid">
-        <div class="card"><div class="kicker">Cars</div><h3>Street to GT</h3><p>A nimble street car, a hot hatch, a muscle car and a GT, each with its own engine sound.</p></div>
-        <div class="card"><div class="kicker">Upgrades</div><h3>Engine, brakes, tires</h3><p>Spend the credits you earn, and tune each car from grippy to drifty.</p></div>
-        <div class="card"><div class="kicker">Looks</div><h3>Earn your style</h3><p>Wheels, custom paint, spoilers, wide body kits and the gold Legend look, unlocked as you level up.</p></div>
-        <div class="card"><div class="kicker">Sound</div><h3>Your radio</h3><p>Built-in stations, or your own Apple Music playlists on the car radio.</p></div>
+      <div class="intro">
+        <h2>Build your Garage</h2>
+        <p>Four cars, earned by racing. Upgrades come from credits you win on the track, never from a store.</p>
+      </div>
+      <div class="features four">
+        <div><div class="kicker">Cars</div><h3>Street to GT</h3><p>A nimble street car, a hot hatch, a muscle car and a GT, each with its own engine sound.</p></div>
+        <div><div class="kicker">Upgrades</div><h3>Engine, brakes, tires</h3><p>Spend the credits you earn, and tune each car from grippy to drifty.</p></div>
+        <div><div class="kicker">Looks</div><h3>Earn your style</h3><p>Wheels, custom paint, spoilers, wide body kits and the gold Legend look, unlocked as you level up.</p></div>
+        <div><div class="kicker">Sound</div><h3>Your radio</h3><p>Built-in stations, or your own Apple Music playlists on the car radio.</p></div>
       </div>
     </div>
   </section>
 
   <section class="alt">
     <div class="wrap">
-      <h2>Free to start. One purchase for everything.</h2>
-      <p>No ads, no coins, no energy, no timers.</p>
+      <div class="intro">
+        <h2>Free to start. One purchase for everything.</h2>
+        <p>No ads, no coins, no energy, no timers.</p>
+      </div>
       <div class="split">
         <div class="tier">
           <h3>Free</h3>

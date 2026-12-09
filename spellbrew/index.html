@@ -18,15 +18,16 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/icon.png">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <header class="top">
     <div class="wrap">
       <div class="crumbs"><a class="studio" href="../" title="Appy Hour Studios" aria-label="Appy Hour Studios home"><img src="../assets/appy-hour-mark-72.webp?v=2" alt="" width="48" height="72"></a><a class="brand" href="./"><img src="assets/icon.png" alt="">Spellbrew</a></div>
       <nav class="nav">
-        <a href="#daily" class="hide-sm">Daily Brew</a>
         <a href="#play" class="hide-sm">How it plays</a>
+        <a href="#daily" class="hide-sm">Daily Brew</a>
+        <a href="#rooms" class="hide-sm">The apothecary</a>
         <a href="#faq">FAQ</a>
         <a href="support.html">Support</a>
       </nav>
@@ -46,58 +47,104 @@
     </div>
   </div>
 
-  <!-- The App Store screenshots (from ~/dev/spellbrew/docs/store), in a grid that wraps: no sideways scrolling. -->
-  <div class="shots" aria-label="Screenshots">
-    <img src="assets/shot-play.webp" width="600" height="1304" loading="lazy" alt="Sort the letters, brew the words: a Snacks level with CANDY brewed, the letters of CHIMP, GUYS, JERK and SALSA still to sort, and two letters in the cauldron">
-    <img src="assets/shot-daily.webp" width="600" height="1304" loading="lazy" alt="A new Daily Brew every day: the home screen with Fig in the cauldron, the Play button, today's Daily Brew and the Daily Quests bar">
-    <img src="assets/shot-events.webp" width="600" height="1304" loading="lazy" alt="Weekly events with trophies to win: Winter Week's seven daily puzzles, three brewed, and a trophy case">
-    <img src="assets/shot-quests.webp" width="600" height="1304" loading="lazy" alt="Daily quests and rewards: three quests for today, one ready to collect, and the quest chest">
-    <img src="assets/shot-book.webp" width="600" height="1304" loading="lazy" alt="Collect over 2,500 magic words: the Spellbook with 663 words collected across themes like Pets, Fruit and Ocean">
-    <img src="assets/shot-howto.webp" width="600" height="1304" loading="lazy" alt="Easy to learn, magic to master: Fig's how-to-play guide, bringing an R back from the cauldron">
-    <img src="assets/shot-workshop.webp" width="600" height="1304" loading="lazy" alt="Decorate Fig's Workshop: shelves, a moon window, potions and a rug placed around Fig's cauldron">
-    <img src="assets/shot-grand.webp" width="600" height="1304" loading="lazy" alt="Endless levels that keep you guessing: a level past 100 with longer words and a mystery letter">
-  </div>
-
-  <section id="daily">
+  <!-- Four App Store screenshots (from ~/dev/spellbrew/docs/store) up front, the rest one tap away. -->
+  <section class="gallery" aria-label="Screenshots">
     <div class="wrap">
-      <h2>A new brew every day</h2>
-      <p>Something to come back for, every day.</p>
-      <div class="grid">
-        <div class="card"><div class="kicker">Daily Brew</div><h3>One puzzle, everyone</h3><p>The same puzzle for every player each day. Brew it in as few moves as you can, then share your result as a picture card.</p></div>
-        <div class="card"><div class="kicker">Streaks</div><h3>Keep it brewing</h3><p>Play each day to grow your streak, with rewards at 3, 7, 14, 30, 50 and 100 days and the Moon Hat at 30. Miss a day and a Streak Shield covers it. A free one turns up every week.</p></div>
-        <div class="card"><div class="kicker">Daily quests</div><h3>Three a day</h3><p>Three new quests every day, like brewing a five-letter word. Each pays coins, and finishing all three opens the quest chest.</p></div>
-        <div class="card"><div class="kicker">Weekly events</div><h3>A trophy to win</h3><p>Each week brings a themed event of seven puzzles, one a day, ending in a Grand Brew. Brew all seven for the week's trophy, 400 coins and a booster of each kind.</p></div>
-        <div class="card"><div class="kicker">Game Center</div><h3>Leaderboards and achievements</h3><p>Four leaderboards, from the Daily Brew in the fewest moves to your longest streak, and 20 achievements to earn.</p></div>
-        <div class="card"><div class="kicker">Reminders</div><h3>Only if you want them</h3><p>Fig can nudge you when a new Daily Brew is ready. Turn reminders on or off any time in Settings.</p></div>
+      <div class="shots">
+        <img src="assets/shot-play.webp" width="600" height="1304" loading="lazy" alt="Sort the letters, brew the words: a Snacks level with CANDY brewed, the letters of CHIMP, GUYS, JERK and SALSA still to sort, and two letters in the cauldron">
+        <img src="assets/shot-daily.webp" width="600" height="1304" loading="lazy" alt="A new Daily Brew every day: the home screen with Fig in the cauldron, the Play button, today's Daily Brew and the Daily Quests bar">
+        <img src="assets/shot-events.webp" width="600" height="1304" loading="lazy" alt="Weekly events with trophies to win: Winter Week's seven daily puzzles, three brewed, and a trophy case">
+        <img src="assets/shot-book.webp" width="600" height="1304" loading="lazy" alt="Collect over 2,500 magic words: the Spellbook with 663 words collected across themes like Pets, Fruit and Ocean">
+      </div>
+      <details class="more-shots">
+        <summary>More screenshots</summary>
+        <div class="shots">
+          <img src="assets/shot-quests.webp" width="600" height="1304" loading="lazy" alt="Daily quests and rewards: three quests for today, one ready to collect, and the quest chest">
+          <img src="assets/shot-howto.webp" width="600" height="1304" loading="lazy" alt="Easy to learn, magic to master: Fig's how-to-play guide, bringing an R back from the cauldron">
+          <img src="assets/shot-workshop.webp" width="600" height="1304" loading="lazy" alt="Decorate Fig's Workshop: shelves, a moon window, potions and a rug placed around Fig's cauldron">
+          <img src="assets/shot-grand.webp" width="600" height="1304" loading="lazy" alt="Endless levels that keep you guessing: a level past 100 with longer words and a mystery letter">
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="play">
+    <div class="wrap">
+      <div class="intro">
+        <h2>A sorting puzzle that spells</h2>
+        <p>If you've ever sorted colored water into tubes, you already know how to play. The twist: every full vial has to spell a word.</p>
+      </div>
+
+      <div class="spot">
+        <div class="phone"><img src="assets/screen-howto.webp" width="600" height="1304" loading="lazy" alt="Fig's how-to-play guide: DOG brewed in a Pets level, and an R being brought back from the cauldron"></div>
+        <div class="spot-copy">
+          <div class="kicker">Sort and brew</div>
+          <h3>Every vial a word</h3>
+          <p>Slide a vial's last letter into another vial with room, or tap to lift it and tap where it goes. Fill a vial so it spells one of the level's secret words and it's corked and glows with its potion color. Brew them all to finish the level.</p>
+          <ul class="points">
+            <li><strong>The cauldron:</strong> it holds a couple of letters for later, while you dig out the one you need.</li>
+            <li><strong>Fewer moves, more stars:</strong> finish with moves to spare for three stars. Undo takes back a slip.</li>
+            <li><strong>A clue that fades:</strong> at first every letter is tinted with its word's color, so it plays like a color sort. From level 21 the colors fade, and the theme becomes your clue.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="spot flip">
+        <div class="phone"><img src="assets/screen-letters.webp" width="600" height="1304" loading="lazy" alt="A Daily Brew in play: four vials of letters, one hiding a mystery letter, with the Color Drop, Peek and Extra Flask boosters below"></div>
+        <div class="spot-copy">
+          <div class="kicker">Boosters and special letters</div>
+          <h3>A little help, and a few surprises</h3>
+          <p>Peek, Color Drop, Extra Flask and Reveal are there for when you're stuck, with a few free from level 4.</p>
+          <ul class="points">
+            <li><strong>Golden letters:</strong> brew one into a word for bonus coins.</li>
+            <li><strong>Mystery letters:</strong> from level 30, they hide until they're the last letter in their vial.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="spot">
+        <div class="phone"><img src="assets/screen-workshop.webp" width="600" height="1304" loading="lazy" alt="Fig's Workshop, all 18 pieces placed, with Fig's hats to choose from: Wizard Hat, Flower Crown, Party Hat, Chef's Hat, Royal Crown and Star Halo"></div>
+        <div class="spot-copy">
+          <div class="kicker">Fig's Workshop</div>
+          <h3>Make it cozy</h3>
+          <p>Spend your coins on 18 pieces of decor for Fig's room. Furnish it and familiars move in, each with a perk, like Hoot the Owl's free Peek every day.</p>
+          <ul class="points">
+            <li><strong>Fig's hats:</strong> a flower crown, a party hat, a chef's hat and a royal crown for coins, a starry halo for stars, and the Moon Hat for a 30-day streak.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="features">
+        <div><div class="kicker">Grand Brew</div><h3>Every tenth level</h3><p>More mixing, fewer spare moves and a bigger reward. Past level 100, words get longer and colors fewer.</p></div>
+        <div><div class="kicker">Spellbook</div><h3>Collect every word</h3><p>Over 2,500 theme words to find. Each one you brew is written into its theme's page, with coins for every ten words.</p></div>
+        <div><div class="kicker">Daily gift</div><h3>From Fig, every day</h3><p>A seven-day calendar of coins and boosters that grows the more days you come back.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="alt" id="play">
+  <section class="alt" id="daily">
     <div class="wrap">
-      <h2>A sorting puzzle that spells</h2>
-      <p>If you've ever sorted colored water into tubes, you already know how to play. The twist: every full vial has to spell a word.</p>
-      <div class="grid">
-        <div class="card"><div class="kicker">Sort</div><h3>Slide or tap</h3><p>Slide a vial's last letter into another vial with room, or tap to lift it and tap where it goes. Only the last letter in a vial can move.</p></div>
-        <div class="card"><div class="kicker">Cauldron</div><h3>Room to think</h3><p>The cauldron below the vials holds a couple of letters for later, while you dig out the one you need.</p></div>
-        <div class="card"><div class="kicker">Brew</div><h3>Every vial a word</h3><p>Fill a vial so it spells one of the level's secret words and it's corked and glows with its potion color. Brew them all to finish the level.</p></div>
-        <div class="card"><div class="kicker">Moves</div><h3>Fewer moves, more stars</h3><p>Each level gives you a number of moves. Finish with moves to spare for three stars. Undo takes back a slip.</p></div>
-        <div class="card"><div class="kicker">Colors</div><h3>A clue that fades</h3><p>At first every letter is tinted with its word's color, so it plays like a color sort. From level 21 the colors fade, and the theme becomes your clue.</p></div>
-        <div class="card"><div class="kicker">Boosters</div><h3>A little help</h3><p>Peek, Color Drop, Extra Flask and Reveal for when you're stuck, with a few free from level 4.</p></div>
-        <div class="card"><div class="kicker">Special letters</div><h3>Golden and mystery</h3><p>Brew a golden letter into a word for bonus coins. From level 30, mystery letters hide until they're the last letter in their vial.</p></div>
-        <div class="card"><div class="kicker">Grand Brew</div><h3>Every tenth level</h3><p>More mixing, fewer spare moves and a bigger reward. Past level 100, words get longer and colors fewer.</p></div>
-        <div class="card"><div class="kicker">Spellbook</div><h3>Collect every word</h3><p>Over 2,500 theme words to find. Each one you brew is written into its theme's page, with coins for every ten words.</p></div>
-        <div class="card"><div class="kicker">Fig's Workshop</div><h3>Make it cozy</h3><p>Spend your coins on 18 pieces of decor for Fig's room. Furnish it and familiars move in, each with a perk, like Hoot the Owl's free Peek every day.</p></div>
-        <div class="card"><div class="kicker">Fig's hats</div><h3>Dress up Fig</h3><p>A flower crown, a party hat, a chef's hat and a royal crown for coins, a starry halo for stars, and the Moon Hat for a 30-day streak.</p></div>
-        <div class="card"><div class="kicker">Daily gift</div><h3>From Fig, every day</h3><p>A seven-day calendar of coins and boosters that grows the more days you come back.</p></div>
+      <div class="intro">
+        <h2>A new brew every day</h2>
+        <p>Something to come back for, every day.</p>
+      </div>
+      <div class="features">
+        <div><div class="kicker">Daily Brew</div><h3>One puzzle, everyone</h3><p>The same puzzle for every player each day. Brew it in as few moves as you can, then share your result as a picture card.</p></div>
+        <div><div class="kicker">Streaks</div><h3>Keep it brewing</h3><p>Play each day to grow your streak, with rewards at 3, 7, 14, 30, 50 and 100 days and the Moon Hat at 30. Miss a day and a Streak Shield covers it. A free one turns up every week.</p></div>
+        <div><div class="kicker">Daily quests</div><h3>Three a day</h3><p>Three new quests every day, like brewing a five-letter word. Each pays coins, and finishing all three opens the quest chest.</p></div>
+        <div><div class="kicker">Weekly events</div><h3>A trophy to win</h3><p>Each week brings a themed event of seven puzzles, one a day, ending in a Grand Brew. Brew all seven for the week's trophy, 400 coins and a booster of each kind.</p></div>
+        <div><div class="kicker">Game Center</div><h3>Leaderboards and achievements</h3><p>Four leaderboards, from the Daily Brew in the fewest moves to your longest streak, and 20 achievements to earn.</p></div>
+        <div><div class="kicker">Reminders</div><h3>Only if you want them</h3><p>Fig can nudge you when a new Daily Brew is ready. Turn reminders on or off any time in Settings.</p></div>
       </div>
     </div>
   </section>
 
-  <section>
+  <section id="rooms">
     <div class="wrap">
-      <h2>Eight rooms, 70 themes</h2>
-      <p>Twenty levels in each room of Fig's apothecary, each with its own colors, and then the rooms come around again with fresh puzzles, so the levels never run out. Themes run from Pets and Breakfast to Pirates and Dinosaurs.</p>
+      <div class="intro">
+        <h2>Eight rooms, 70 themes</h2>
+        <p>Twenty levels in each room of Fig's apothecary, each with its own colors, and then the rooms come around again with fresh puzzles, so the levels never run out. Themes run from Pets and Breakfast to Pirates and Dinosaurs.</p>
+      </div>
       <ul class="rooms">
         <li><strong>Attic Apothecary</strong><span>Candlelight and violet dusk, where Fig's brewing begins.</span></li>
         <li><strong>Moonpetal Garden</strong><span>Fireflies drifting through a teal night.</span></li>
@@ -113,7 +160,7 @@
 
   <section class="alt">
     <div class="wrap">
-      <h2>Made for everyone</h2>
+      <div class="intro"><h2>Made for everyone</h2></div>
       <div class="grid">
         <div class="card"><div class="kicker">Clear to see</div><h3>Big, clear letters</h3><p>Every letter is printed on its bubble, so the colors are a help, never a must. VoiceOver reads out each vial.</p></div>
         <div class="card"><div class="kicker">At your pace</div><h3>No timers, ever</h3><p>Think as long as you like. Fig walks you through the first levels and explains each new idea the first time you meet it.</p></div>
