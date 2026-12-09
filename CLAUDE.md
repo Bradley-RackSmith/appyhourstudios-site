@@ -41,7 +41,7 @@ Each app's pages keep their own look, inside one shared frame:
   (live apps first, then Coming soon; a lone card spans the row). Each card has a banner from
   `assets/cards/<app>.webp` (640×336, drawn at 2× to one template: the app's own colours with three of its
   real screens in phone frames fanned out, no text, since the card names the app; ReRoute, a landscape game,
-  has one sideways phone with its street scene), the app's short name (Ricoshot, not "Ricoshot: Slime Siege"),
+  has three sideways phones over its racing red with a checkered strip), the app's short name (Ricoshot, not "Ricoshot: Slime Siege"),
   a status tag
   (`.status.live` "On the App Store" or `.status.soon` "Coming soon"), and on live apps an "App Store ↗"
   link. On release day: switch the tag, add the App Store link, and move the card up with the live ones.
