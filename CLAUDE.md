@@ -77,9 +77,10 @@ and name sit on a dark navy "aurora" band (`.band`, on the home and 404 pages) o
   web copies of the screenshots and videos into `reroute/assets/` here. It finds this repo next to
   it (`../appyhourstudios-site`), or wherever `SITE_REPO` points.
 - **RackSmith** screenshots and icons come from the RackSmith project; copy them into `racksmith/`.
-  The press kit's downloads in `racksmith/press/` are the 1.4 store set (`store-assets/app-store-1.4-6.9in/`,
-  `app-store-1.4-watch/`, `header-and-search-1.4/`, `assets/icon.png`), with `thumb-*.webp` previews made
-  from them. Refresh them when a release brings new screenshots.
+  The press kit's downloads in `racksmith/press/` are the 2.0 store set (`store-assets/app-store-2.0-6.9in/`,
+  `header-and-search-2.0/header-21x9-3840x1646.png`; the Watch shots are still 1.4's `app-store-1.4-watch/`),
+  with `thumb-*.webp` previews made from them. The 2.0 home page's `v2-*.webp` screens came from the app
+  session's simulator captures (`store-assets/raw-2.0/`). Refresh them when a release brings new screenshots.
 - App facts (features, prices, versions, what's free) come from each app's own project: check
   there, or ask, before changing claims on a page.
 
