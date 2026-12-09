@@ -1,6 +1,11 @@
 /* Appy Hour Studios: the studio's home page. Each app's pages keep their own look.
    Colours come from the logo artwork: navy lettering and the app tiles' colours.
    The logo sits on a dark "aurora" band; the page below is near-white. */
+/* The wordmark's typeface: Fredoka (SIL Open Font License, assets/fonts/OFL-Fredoka.txt),
+   served from this site. Its rounded letters match the rounded app icons in the art. */
+@font-face { font-family: "Fredoka"; font-weight: 700; font-display: swap; src: url("assets/fonts/Fredoka_700Bold.ttf") format("truetype"); }
+@font-face { font-family: "Fredoka"; font-weight: 600; font-display: swap; src: url("assets/fonts/Fredoka_600SemiBold.ttf") format("truetype"); }
+
 :root {
   --bg: #f6f7fb;
   --night: #0e1433;   /* the band behind the logo */
@@ -86,18 +91,20 @@ a:hover { color: var(--orange-ink); }
 .name h1 { margin: 0; line-height: 0.95; }
 .appy {
   display: block;
-  font-size: clamp(44px, 8vw, 72px);
-  font-weight: 900;
-  letter-spacing: -0.03em;
+  font-family: "Fredoka", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: clamp(48px, 8.6vw, 78px);
+  font-weight: 700;
+  letter-spacing: -0.01em;
   color: var(--text);
 }
 .studios {
   display: inline-block;
   margin-top: 12px;
+  font-family: "Fredoka", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   font-size: clamp(20px, 3.4vw, 28px);
-  font-weight: 800;
-  letter-spacing: 0.55em;
-  margin-right: -0.55em;  /* no trailing gap after the last letter */
+  font-weight: 600;
+  letter-spacing: 0.5em;
+  margin-right: -0.5em;  /* no trailing gap after the last letter */
   text-transform: uppercase;
   background: var(--tiles);
   -webkit-background-clip: text;
@@ -108,8 +115,9 @@ a:hover { color: var(--orange-ink); }
 
 /* The 404 page still uses the text brand. */
 .brand {
+  font-family: "Fredoka", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   font-size: clamp(30px, 7vw, 46px);
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--text);
 }

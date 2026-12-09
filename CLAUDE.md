@@ -95,7 +95,7 @@ The studio art is the hourglass inside a phone, with app icons in its glass stre
 of the screen (December 2026, made with an image generator from a brief, then cut out by hand).
 `assets/appy-hour-mark.webp` (640 wide) and `-480.webp` are it on a transparent background, shown
 at 268px wide (200px on phones) with a faint blue CSS glow; `-72.webp` is the copy for the apps'
-top bars. The name next to it is real text. The favicons are the top bulb and glowing neck on
+top bars. The name next to it is real text, set in Fredoka (Bold for "Appy Hour", SemiBold for "STUDIOS"), served from `assets/fonts/` with its licence (`OFL-Fredoka.txt`, keep it with the fonts); the same files as Beeplings uses. The favicons are the top bulb and glowing neck on
 navy; `apple-touch-icon.png`, `icon-192/512.png` are the whole art on navy; `og-image.jpg` is
 the art and the name on the navy aurora. The source is 914×1363: big enough for the web, not for
 print. A larger export from the image tool is needed for print or a big press image.
