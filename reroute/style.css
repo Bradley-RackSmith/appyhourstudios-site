@@ -95,9 +95,11 @@ img { max-width: 100%; display: block; }
    Each opens the full-size picture. No sideways scrolling at any width. */
 .gallery { padding: 28px 0 8px; }
 .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-.shot { display: block; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--asphalt-2); transition: transform 0.15s, border-color 0.15s; }
+.shot { display: block; text-decoration: none; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--asphalt-2); transition: transform 0.15s, border-color 0.15s; }
 .shot:hover { transform: translateY(-2px); border-color: var(--muted); }
 .shot img { display: block; width: 100%; height: auto; aspect-ratio: 2868 / 1320; }
+.shot .cap { display: block; text-decoration: none; padding: 10px 14px 12px; font-size: 14px; line-height: 1.35; color: var(--muted); }
+.shot .cap b { display: block; color: var(--text); font-size: 15px; }
 .more-shots { margin: 14px 0 0; padding: 0; background: none; border: 0; }
 .more-shots > summary { display: inline-block; padding: 10px 18px; border: 1px solid var(--line); border-radius: 999px; background: var(--asphalt-3); color: var(--text); font-size: 15px; list-style: none; }
 .more-shots > summary::-webkit-details-marker { display: none; }
@@ -287,3 +289,7 @@ section .spot + .features { margin-top: 64px; }
 .support details[open] summary::after { content: "\2013"; }
 .support details > p { margin: 0; padding: 0 18px 12px; color: var(--muted); }
 .support details > p:last-child { padding-bottom: 16px; }
+
+/* Even line breaks: headings and taglines balanced, no lone last word in paragraphs. */
+h1, h2, h3, .tagline, .lede, summary { text-wrap: balance; }
+p, li, figcaption { text-wrap: pretty; }

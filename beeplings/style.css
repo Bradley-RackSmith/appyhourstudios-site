@@ -237,3 +237,7 @@ footer a { color: var(--ink-2); }
 .support details[open] summary::after { content: "\2013"; }
 .support details > p { margin: 0; padding: 0 18px 12px; color: var(--ink-2); }
 .support details > p:last-child { padding-bottom: 16px; }
+
+/* Even line breaks: headings and taglines balanced, no lone last word in paragraphs. */
+h1, h2, h3, .tagline, .lede, summary { text-wrap: balance; }
+p, li, figcaption { text-wrap: pretty; }

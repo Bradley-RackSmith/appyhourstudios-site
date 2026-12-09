@@ -312,3 +312,7 @@ a[href^="mailto:"] { overflow-wrap: anywhere; }
 .cta .req { margin: 18px auto 0; color: var(--muted); font-size: 14px; }
 .req span { white-space: nowrap; }
 @media (max-width: 360px) { .req span { white-space: normal; } }
+
+/* Even line breaks: headings and taglines balanced, no lone last word in paragraphs. */
+h1, h2, h3, .tagline, .lede, summary { text-wrap: balance; }
+p, li, figcaption { text-wrap: pretty; }

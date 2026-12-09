@@ -12,9 +12,9 @@ anything private here: personal email addresses, keys, tokens, unreleased plans.
 | Path | What it is |
 | --- | --- |
 | `index.html`, `studio.css`, `assets/` | The studio home page and its logo, icons, link-preview image and card banners (`assets/cards/`) |
-| `favicon.ico`, `site.webmanifest`, `404.html`, `CNAME`, `.nojekyll` | Site-wide files (`CNAME` holds the domain: don't change it) |
+| `favicon.ico`, `site.webmanifest`, `404.html`, `CNAME`, `.nojekyll`, `robots.txt`, `sitemap.xml` | Site-wide files (`CNAME` holds the domain: don't change it) |
 | `app-ads.txt` | AdMob's authorised-seller line for the games (publisher pub-6074507773310432). Google crawls it from the developer website in each App Store listing: keep it at the site root, unchanged unless AdMob says so. |
-| `reroute/` | ReRoute Racing: home, support, privacy, press kit, `assets/` |
+| `reroute/` | ReRoute Racing: home, support, privacy, press kit, `assets/` (`shots/` and `press/` are the store frames from the game's `web.ps1`; `screens/` are clean captures from its `store/raw/`, captioned on the page) |
 | `reroute/remote-settings.json` | **Read by the live ReRoute app at launch** (map services on, slow or off; busy message). A broken file affects every player: keep it valid JSON and change it only on purpose. |
 | `racksmith/` | RackSmith Fitness: home, support, privacy, press kit (`press.html`, files in `press/`) |
 | `racksmith/fonts/` | Teko (headings) and Inter (text), Latin sets from Google Fonts, with their `OFL-*.txt` licences: keep them together |
@@ -34,7 +34,7 @@ Each app's pages keep their own look, inside one shared frame:
   page's sections (as `./#…` on other pages) and **Support**, with `aria-current="page"` on the page you're on.
 - **Footer:** `© 2026 Appy Hour Studios, LLC` (linking to the studio home), then **Home · Support ·
   Privacy** (· **Press** where there's a press kit).
-- **Titles:** `<App name>` on the home page, then `Support · <App>`, `Privacy Policy · <App>`, `Press kit · <App>`.
+- **Titles:** `<App name>: <what it is> for iPhone` on the home page (under 60 characters, the words people search for: "Word Sort Puzzle", "Star-Block Puzzle"), then `Support · <App>`, `Privacy Policy · <App>`, `Press kit · <App>`.
 - **Support pages** open with the support address and what to include (iPhone model, and what
   happened). **Privacy pages** show `Last updated: <date>.` under the heading.
 - **Studio home:** apps are grouped under **Games** and **Fitness**, two cards across on wide screens
@@ -44,7 +44,8 @@ Each app's pages keep their own look, inside one shared frame:
   has three sideways phones over its racing red with a checkered strip), the app's short name (Ricoshot, not "Ricoshot: Slime Siege"),
   a status tag
   (`.status.live` "On the App Store" or `.status.soon` "Coming soon"), and on live apps an "App Store ↗"
-  link. On release day: switch the tag, add the App Store link, and move the card up with the live ones.
+  link. On release day: switch the tag, add the App Store link, and move the card up with the live ones; on the app's
+  home page add the `apple-itunes-app` meta tag, and `"offers"` (price 0) and `"installUrl"` to its structured data.
   Below the cards: **About the studio** (the promises every app keeps: free to download, no account,
   progress on your phone, no analytics; keep them true for every new app), then **Contact** (links to
   each app's Support page, and bw@appyhourstudios.com for business and press).
@@ -81,6 +82,18 @@ and name sit on a dark navy "aurora" band (`.band`, on the home and 404 pages) o
 - **Privacy policies:** change the "Last updated" date whenever the wording changes.
 - **Images:** WebP where possible, sized for how they're shown, with `width`/`height` and alt text.
 - **Check every change at phone width** (375px) as well as desktop, with no sideways scrolling.
+
+## Search (SEO)
+
+- Every page's `<head>` has, after the description: `<link rel="canonical">` (its full https address, `/<app>/`
+  for home pages), `og:` tags (type, site_name, title, description, url, a 1200×630 image) and `twitter:card`.
+  Support, privacy and press pages share their app's `og-image.jpg`.
+- Each app's home page has a `MobileApplication` block of structured data (`application/ld+json`): name, url,
+  description, image, iOS version, category, publisher, and for live apps a free `Offer` and the App Store
+  `installUrl`. The studio home has the `Organization` and `WebSite`. Keep the facts in step with the page
+  (iOS version, price). Never add ratings or reviews that aren't real.
+- `sitemap.xml` lists every page (not `404.html`, which is `noindex`): add new pages to it, and update a
+  page's `<lastmod>` when its content changes. `robots.txt` points to it.
 
 ## Preview, publish, check
 

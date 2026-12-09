@@ -243,3 +243,7 @@ section .spot + .features { margin-top: 72px; }
 
 /* The twelve constellations two across on phones, so the list stays short. */
 @media (max-width: 520px) { .stars { grid-template-columns: 1fr 1fr; gap: 2px 18px; } .stars span { font-size: 14px; } }
+
+/* Even line breaks: headings and taglines balanced, no lone last word in paragraphs. */
+h1, h2, h3, .tagline, .lede, summary { text-wrap: balance; }
+p, li, figcaption { text-wrap: pretty; }
