@@ -29,7 +29,7 @@ Each app's pages keep their own look, inside one shared frame:
 - **Top bar** (`.top` in each app's `style.css`): the studio's aurora colours over navy with the tile
   strip beneath. It opens with `.crumbs`: the studio's hourglass mark on a light tile
   (`../assets/appy-hour-mark-72.webp`, linking to the studio home), a divider, then the app's icon and
-  name (linking to the app's home). The top nav is the **same on every page of an app**: the home
+  name (linking to the app's home), the name set in the studio's Fredoka SemiBold (the `.crumbs .brand` rule at the end of each app's `style.css`). The top nav is the **same on every page of an app**: the home
   page's sections (as `./#…` on other pages) and **Support**, with `aria-current="page"` on the page you're on.
 - **Footer:** `© 2026 Appy Hour Studios, LLC` (linking to the studio home), then **Home · Support ·
   Privacy** (· **Press** where there's a press kit).
