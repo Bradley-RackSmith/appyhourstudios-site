@@ -14,6 +14,7 @@ anything private here: personal email addresses, keys, tokens, unreleased plans.
 | `index.html`, `studio.css`, `assets/` | The studio home page and its logo, icons, link-preview image and card banners (`assets/cards/`) |
 | `favicon.ico`, `site.webmanifest`, `404.html`, `CNAME`, `.nojekyll`, `robots.txt`, `sitemap.xml` | Site-wide files (`CNAME` holds the domain: don't change it) |
 | `app-ads.txt` | AdMob's authorised-seller line for the games (publisher pub-6074507773310432). Google crawls it from the developer website in each App Store listing: keep it at the site root, unchanged unless AdMob says so. |
+| `news/` | The studio's News page (`index.html`, newest first, each post an `<article class="post" id="…">`) and its Atom feed `feed.xml`. On every launch or notable update: add a post (only what's on the App Store, never plans), regenerate `feed.xml` with `python3 news/make-feed.py`, update the three **Latest news** cards on the studio home, and the sitemap's `<lastmod>` |
 | `reroute/` | ReRoute Racing: home, support, privacy, press kit, `assets/` (`shots/`, `press/` and `hero.mp4` come from the game's `web.ps1`; `hero-phone.mp4` is a 960-wide copy of `hero.mp4` for phones (ffmpeg, CRF 30): remake it when `hero.mp4` changes; the trailer's cover, `preview-cover.jpg`, is a clean capture from `store/raw/` (the `preview.jpg` that `web.ps1` writes has a caption burned in: don't use it); `screens/` are clean captures from its `store/raw/`, captioned on the page) |
 | `reroute/remote-settings.json` | **Read by the live ReRoute app at launch** (map services on, slow or off; busy message). A broken file affects every player: keep it valid JSON and change it only on purpose. |
 | `racksmith/` | RackSmith Fitness: home, support, privacy, press kit (`press.html`, files in `press/`) |
@@ -49,7 +50,7 @@ Each app's pages keep their own look, inside one shared frame:
   (`.status.live` "On the App Store" or `.status.soon` "Coming soon"), and on live apps an "App Store ↗"
   link. On release day: switch the tag, add the App Store link, and move the card up with the live ones; on the app's
   home page add the `apple-itunes-app` meta tag, and `"offers"` (price 0) and `"installUrl"` to its structured data.
-  Below the cards: **About the studio** (the promises every app keeps: free to download, no account,
+  Below the cards: **Latest news** (the three newest posts from `news/`), then **About the studio** (the promises every app keeps: free to download, no account,
   progress on your phone, no analytics; keep them true for every new app), then **Contact** (links to
   each app's Support page, and bw@appyhourstudios.com for business and press).
 - A new app copies this frame: the `.crumbs` CSS block at the end of any app's `style.css`, the header, the footer.

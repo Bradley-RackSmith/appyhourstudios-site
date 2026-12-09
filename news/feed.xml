@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Appy Hour Studios news</title>
+  <subtitle>New iPhone games and apps from Appy Hour Studios, and the updates that bring new things to them.</subtitle>
+  <link href="https://appyhourstudios.com/news/feed.xml" rel="self"/>
+  <link href="https://appyhourstudios.com/news/"/>
+  <id>https://appyhourstudios.com/news/</id>
+  <updated>2026-12-09T12:00:00-05:00</updated>
+  <author><name>Appy Hour Studios</name></author>
+  <icon>https://appyhourstudios.com/assets/icon-192.png</icon>
+  <entry>
+    <title>Spellbrew 1.1: daily quests, weekly events and Game Center</title>
+    <link href="https://appyhourstudios.com/news/#spellbrew-1-1"/>
+    <id>https://appyhourstudios.com/news/#spellbrew-1-1</id>
+    <updated>2026-12-09T12:00:00-05:00</updated>
+    <summary>Spellbrew&#x27;s first big update gives you something new to brew every day, and every week.</summary>
+    <content type="html">&lt;p&gt;Spellbrew&#x27;s first big update gives you something new to brew every day, and every week.&lt;/p&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;strong&gt;Daily quests:&lt;/strong&gt; three new quests every day, with coins and a quest chest to open.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Weekly events:&lt;/strong&gt; a themed week of seven puzzles, one a day, with a trophy to win.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Game Center:&lt;/strong&gt; four leaderboards and 20 achievements.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Streaks:&lt;/strong&gt; rewards for keeping your Daily Brew streak going, Streak Shields for the days you miss, and a share card for your result.&lt;/li&gt;
+        &lt;li&gt;Over 1,000 new theme words, trickier levels past level 100, and a new Reveal booster.&lt;/li&gt;
+      &lt;/ul&gt;
+      &lt;p&gt;&lt;a href=&quot;https://appyhourstudios.com/spellbrew/&quot;&gt;About Spellbrew&lt;/a&gt; · &lt;a href=&quot;https://apps.apple.com/app/id6841701589&quot;&gt;App Store ↗&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>ReRoute Racing 1.1: rain, fog and racing after dark</title>
+    <link href="https://appyhourstudios.com/news/#reroute-1-1"/>
+    <id>https://appyhourstudios.com/news/#reroute-1-1</id>
+    <updated>2026-12-03T12:00:00-05:00</updated>
+    <summary>Race any course in Clear, Rain or Fog, at any time of day. In the rain the road shines wet and grip drops, and wet laps keep their own best times and trophies. After dark the city lights up and your headlights light the road.</summary>
+    <content type="html">&lt;p&gt;Race any course in Clear, Rain or Fog, at any time of day. In the rain the road shines wet and grip drops, and wet laps keep their own best times and trophies. After dark the city lights up and your headlights light the road.&lt;/p&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;strong&gt;Game Center:&lt;/strong&gt; leaderboards for every Famous Circuit and for Today&#x27;s Track, and 16 achievements.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;New circuits:&lt;/strong&gt; new layouts for Las Vegas, San Francisco, Washington, D.C. and Los Angeles, and a second London circuit over Tower Bridge.&lt;/li&gt;
+        &lt;li&gt;New landmarks, real forests around the mountain circuits, and overpasses to race underneath.&lt;/li&gt;
+        &lt;li&gt;Easier to play: every setting works with a game controller, text follows your iPhone&#x27;s text size, and VoiceOver reads more.&lt;/li&gt;
+      &lt;/ul&gt;
+      &lt;p&gt;&lt;a href=&quot;https://appyhourstudios.com/reroute/&quot;&gt;About ReRoute Racing&lt;/a&gt; · &lt;a href=&quot;https://apps.apple.com/app/id6823626354&quot;&gt;App Store ↗&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Spellbrew is out</title>
+    <link href="https://appyhourstudios.com/news/#spellbrew-launch"/>
+    <id>https://appyhourstudios.com/news/#spellbrew-launch</id>
+    <updated>2026-12-02T12:00:00-05:00</updated>
+    <summary>Our new word puzzle is part color sort, part word game. Letters float in glass vials, and each vial hides a secret word from the level&#x27;s theme. Sort the letters until every vial spells a word, and the potion brews. Fig, a cat apprentice in a wizard&#x27;s hat, shows you how.</summary>
+    <content type="html">&lt;p&gt;Our new word puzzle is part color sort, part word game. Letters float in glass vials, and each vial hides a secret word from the level&#x27;s theme. Sort the letters until every vial spells a word, and the potion brews. Fig, a cat apprentice in a wizard&#x27;s hat, shows you how.&lt;/p&gt;
+      &lt;p&gt;At first every word&#x27;s letters share a color, so it plays like a sort puzzle. Then the colors fade and the theme becomes your clue, across 70 themes and over 2,500 words. It&#x27;s free, with no timers, and it plays offline.&lt;/p&gt;
+      &lt;p&gt;&lt;a href=&quot;https://appyhourstudios.com/spellbrew/&quot;&gt;About Spellbrew&lt;/a&gt; · &lt;a href=&quot;https://apps.apple.com/app/id6841701589&quot;&gt;App Store ↗&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>RackSmith 2.0: every kind of training</title>
+    <link href="https://appyhourstudios.com/news/#racksmith-2-0"/>
+    <id>https://appyhourstudios.com/news/#racksmith-2-0</id>
+    <updated>2026-12-01T12:00:00-05:00</updated>
+    <summary>RackSmith&#x27;s biggest update makes it an all-round training app. Alongside strength there&#x27;s now Conditioning, Core, and Mobility &amp; recovery, each with quick workouts, programs that build week by week, and workouts you build yourself, all from the equipment you own.</summary>
+    <content type="html">&lt;p&gt;RackSmith&#x27;s biggest update makes it an all-round training app. Alongside strength there&#x27;s now Conditioning, Core, and Mobility &amp;amp; recovery, each with quick workouts, programs that build week by week, and workouts you build yourself, all from the equipment you own.&lt;/p&gt;
+      &lt;ul&gt;
+        &lt;li&gt;Run one program of each kind at once, each on the days you pick. Today shows what&#x27;s next, and your whole week.&lt;/li&gt;
+        &lt;li&gt;Tell RackSmith about knees, shoulders or a lower back to take care with, and workouts leave out the movements that load them most.&lt;/li&gt;
+        &lt;li&gt;A free workout of every kind: Starter 12, Core 10 and Reset 10.&lt;/li&gt;
+      &lt;/ul&gt;
+      &lt;p&gt;&lt;a href=&quot;https://appyhourstudios.com/racksmith/&quot;&gt;About RackSmith&lt;/a&gt; · &lt;a href=&quot;https://apps.apple.com/us/app/racksmith-fitness/id6819852093&quot;&gt;App Store ↗&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Two new games: Skyfill Squares and Ricoshot</title>
+    <link href="https://appyhourstudios.com/news/#skyfill-ricoshot-launch"/>
+    <id>https://appyhourstudios.com/news/#skyfill-ricoshot-launch</id>
+    <updated>2026-11-19T12:00:00-05:00</updated>
+    <summary>Skyfill Squares is a star-block puzzle. Drag glowing blocks onto the night sky, clear rows and columns, and light the constellation hidden on every board, across 120 levels and twelve original constellations, or play Classic for your best score.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Skyfill Squares&lt;/strong&gt; is a star-block puzzle. Drag glowing blocks onto the night sky, clear rows and columns, and light the constellation hidden on every board, across 120 levels and twelve original constellations, or play Classic for your best score.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Ricoshot: Slime Siege&lt;/strong&gt; is an aim-and-bounce game. Fling a volley of orbs through a field of slimes, and shoot straight through glowing Goo Slimes to coat your orbs with their power. Pick new powers every run, and rebuild Pip&#x27;s World as you go.&lt;/p&gt;
+      &lt;p&gt;Both are free, with no timers, and play offline.&lt;/p&gt;
+      &lt;p&gt;&lt;a href=&quot;https://appyhourstudios.com/skyfill/&quot;&gt;About Skyfill Squares&lt;/a&gt; · &lt;a href=&quot;https://appyhourstudios.com/ricoshot/&quot;&gt;About Ricoshot&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>ReRoute Racing is out</title>
+    <link href="https://appyhourstudios.com/news/#reroute-launch"/>
+    <id>https://appyhourstudios.com/news/#reroute-launch</id>
+    <updated>2026-11-07T12:00:00-05:00</updated>
+    <summary>Most racing games ship a handful of tracks. ReRoute Racing uses the whole map. Race real racetracks, mountain hill climbs and city circuits past their landmarks, or draw a course on the streets outside your door and race it in seconds. It&#x27;s free to start, with no ads and nothing that buys speed.</summary>
+    <content type="html">&lt;p&gt;Most racing games ship a handful of tracks. ReRoute Racing uses the whole map. Race real racetracks, mountain hill climbs and city circuits past their landmarks, or draw a course on the streets outside your door and race it in seconds. It&#x27;s free to start, with no ads and nothing that buys speed.&lt;/p&gt;
+      &lt;p&gt;&lt;a href=&quot;https://appyhourstudios.com/reroute/&quot;&gt;About ReRoute Racing&lt;/a&gt; · &lt;a href=&quot;https://apps.apple.com/app/id6823626354&quot;&gt;App Store ↗&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>RackSmith Fitness is out</title>
+    <link href="https://appyhourstudios.com/news/#racksmith-launch"/>
+    <id>https://appyhourstudios.com/news/#racksmith-launch</id>
+    <updated>2026-11-03T12:00:00-05:00</updated>
+    <summary>Our first app: strength programs built from the equipment you own, whether that&#x27;s a full gym, a garage rack or a pair of dumbbells. RackSmith finds your real working weights, guides every set, and keeps your workouts on your iPhone, with no account and no ads.</summary>
+    <content type="html">&lt;p&gt;Our first app: strength programs built from the equipment you own, whether that&#x27;s a full gym, a garage rack or a pair of dumbbells. RackSmith finds your real working weights, guides every set, and keeps your workouts on your iPhone, with no account and no ads.&lt;/p&gt;
+      &lt;p&gt;&lt;a href=&quot;https://appyhourstudios.com/racksmith/&quot;&gt;About RackSmith&lt;/a&gt; · &lt;a href=&quot;https://apps.apple.com/us/app/racksmith-fitness/id6819852093&quot;&gt;App Store ↗&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

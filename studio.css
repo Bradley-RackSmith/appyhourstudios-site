@@ -66,7 +66,7 @@ a:hover { color: var(--orange-ink); }
 
 /* The slim nav at the top of the band. */
 .sitenav { display: flex; justify-content: flex-end; gap: 4px 26px; flex-wrap: wrap; padding-top: 16px; font-size: 15px; font-weight: 600; }
-.sitenav a { color: #d7dbf2; text-decoration: none; }
+.sitenav a { color: #e3e6f8; text-decoration: none; }
 .sitenav a:hover, .sitenav a:focus-visible { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
 .band .appy, .band .brand { color: #f3f5ff; }
 .band .tagline { color: #e2e6fa; }
@@ -216,6 +216,53 @@ footer a { color: var(--muted); }
   .mark { width: 200px; }
   .sitenav { justify-content: center; gap: 4px 22px; padding-top: 12px; }
 }
+
+/* News: the studio's subpages share a slim band with the mark and name, then the page title. */
+.band.slim .studio-bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; padding-top: 12px; }
+.band.slim .sitenav { padding-top: 0; }
+.studio-home { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #f3f5ff; font-family: "Fredoka", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-weight: 700; font-size: 21px; }
+.studio-home img { width: 32px; height: auto; filter: drop-shadow(0 0 8px rgba(90, 150, 255, 0.35)); }
+.studio-home b { font-weight: 600; font-size: 0.72em; letter-spacing: 0.3em; text-transform: uppercase; color: #9fe3f5; }
+.studio-home:hover { color: #fff; }
+.sitenav a[aria-current="page"] { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.page-head { max-width: 760px; padding-top: 34px; padding-bottom: 34px; }
+.page-head h1 { margin: 0; color: #fff; font-family: "Fredoka", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-weight: 700; font-size: clamp(38px, 6vw, 52px); line-height: 1.05; }
+.page-head p { margin: 10px 0 0; color: #d3d8f0; font-size: 18px; }
+main.news, .band.slim .studio-bar { max-width: 760px; }
+.news { padding-top: 32px; }
+.post { margin: 0 0 22px; padding: 22px 24px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 4px 18px rgba(20, 26, 58, 0.06); scroll-margin-top: 16px; }
+.post:target { outline: 3px solid var(--blue); outline-offset: 2px; }
+.post-head { display: flex; align-items: center; gap: 14px; margin: 0 0 12px; }
+.post-head .icons { display: flex; flex: none; }
+.post-head .icons .icon + .icon { margin-left: -14px; }
+.post time { display: block; color: var(--orange-ink); font-size: 13.5px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.post h2 { margin: 2px 0 0; font-size: 22px; line-height: 1.25; letter-spacing: -0.01em; }
+.post p, .post li { color: #3d4462; }
+.post p { margin: 0 0 12px; }
+.post ul { margin: 0 0 12px; padding-left: 20px; }
+.post li { margin: 5px 0; }
+.post li strong, .post p strong { color: var(--text); }
+.post-links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 14px 0 0 !important; font-weight: 700; font-size: 15.5px; }
+.feed-note { color: var(--muted); font-size: 15px; }
+@media (max-width: 599px) {
+  .band.slim .studio-bar { justify-content: center; }
+  .page-head { padding-top: 24px; padding-bottom: 26px; text-align: center; }
+  .post { padding: 18px 16px; }
+  .post h2 { font-size: 19.5px; }
+  .post-head .icon { width: 44px; height: 44px; border-radius: 10px; }
+}
+
+/* The studio home's Latest news: the three newest posts, linking to the News page. */
+.latest { max-width: 1080px; margin-top: 44px; }
+.latest-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; margin: 0 0 14px; }
+.latest h2 { font-size: 23px; margin: 0; letter-spacing: -0.01em; }
+.latest-head a { font-weight: 700; color: var(--orange-ink); }
+.latest-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 14px; }
+.latest-list a { display: flex; align-items: center; gap: 14px; height: 100%; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--text); transition: box-shadow 0.2s; }
+.latest-list a:hover { box-shadow: 0 6px 18px rgba(47, 143, 224, 0.16); color: var(--text); }
+.latest-list .icon { width: 48px; height: 48px; border-radius: 11px; }
+.latest-list time { display: block; color: var(--orange-ink); font-size: 12.5px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.latest-list b { display: block; font-size: 16px; line-height: 1.3; }
 
 
 
