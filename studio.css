@@ -78,8 +78,10 @@ a:hover { color: var(--orange-ink); }
 }
 .mark {
   display: block;
-  width: 320px;
+  width: 268px;
   height: auto;
+  /* A faint blue glow, so the phone lifts off the navy band. */
+  filter: drop-shadow(0 0 18px rgba(90, 150, 255, 0.32)) drop-shadow(0 6px 22px rgba(8, 12, 34, 0.45));
 }
 .name h1 { margin: 0; line-height: 0.95; }
 .appy {
@@ -194,7 +196,7 @@ footer a { color: var(--muted); }
 
 @media (max-width: 599px) {
   .top { flex-direction: column; text-align: center; padding-top: 8px; }
-  .mark { width: 240px; }
+  .mark { width: 200px; }
   .sitenav { justify-content: center; gap: 4px 22px; padding-top: 12px; }
 }
 

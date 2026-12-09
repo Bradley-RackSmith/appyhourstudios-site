@@ -91,8 +91,11 @@ and name sit on a dark navy "aurora" band (`.band`, on the home and 404 pages) o
 
 ## Logo
 
-The studio logo is the hourglass-in-a-phone art. `assets/appy-hour-mark*.webp` is the picture
-with its backdrop made transparent; the name next to it is real text. They, the icons and
-`og-image.jpg` come from a 2000×1125 export (logo about 650×820 of it) whose transparency
-checkerboard was painted in, so it was cut out by colour. A real transparent PNG at 2K or more
-would be sharper still.
+The studio art is the hourglass inside a phone, with app icons in its glass streaming up and out
+of the screen (December 2026, made with an image generator from a brief, then cut out by hand).
+`assets/appy-hour-mark.webp` (640 wide) and `-480.webp` are it on a transparent background, shown
+at 268px wide (200px on phones) with a faint blue CSS glow; `-72.webp` is the copy for the apps'
+top bars. The name next to it is real text. The favicons are the top bulb and glowing neck on
+navy; `apple-touch-icon.png`, `icon-192/512.png` are the whole art on navy; `og-image.jpg` is
+the art and the name on the navy aurora. The source is 914×1363: big enough for the web, not for
+print. A larger export from the image tool is needed for print or a big press image.
