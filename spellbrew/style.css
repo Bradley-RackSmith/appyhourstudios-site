@@ -274,3 +274,27 @@ p, li, figcaption { text-wrap: pretty; }
 @media (max-width: 374px) {
   .crumbs .brand { font-size: 0; gap: 0; }  /* the smallest phones keep the icon; the hero names the app */
 }
+
+/* Press kit */
+.press-page .lede { font-size: 18px; }
+.facts { width: 100%; border-collapse: collapse; margin-top: 18px; font-size: 16px; background: rgba(255, 255, 255, 0.07); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.facts td { padding: 12px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.facts tr:last-child td { border-bottom: 0; }
+.facts td + td { overflow-wrap: anywhere; }
+.facts td:first-child { color: var(--muted); width: 30%; font-weight: 700; font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; padding-top: 15px; }
+.press-h3 { font-size: 20px; margin: 32px 0 14px; }
+.press-h3 span { display: inline-block; color: var(--muted); font-size: 15px; font-weight: 400; }
+.press-row, .press-grid { display: grid; gap: 16px; }
+.press-row { grid-template-columns: 150px 1fr; align-items: end; }
+.press-grid { grid-template-columns: repeat(var(--cols, 4), 1fr); }
+.press-row a, .press-grid a { display: block; color: var(--muted); text-decoration: none; font-size: 14px; line-height: 1.35; }
+.press-row a:hover, .press-grid a:hover { color: var(--text); }
+.press-row img, .press-grid img { display: block; width: 100%; height: auto; border-radius: 12px; margin-bottom: 8px; }
+.press-row img.press-icon { width: 120px; border-radius: 27px; }
+.press-page .small-print { color: var(--muted); font-size: 14px; margin-top: 40px; }
+@media (max-width: 560px) {
+  .press-row { grid-template-columns: 1fr; }
+  .facts td { display: block; width: auto !important; }
+  .facts td:first-child { padding-bottom: 0; border-bottom: 0; }
+  .press-grid { grid-template-columns: repeat(2, 1fr); }
+}
