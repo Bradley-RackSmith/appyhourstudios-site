@@ -5,9 +5,25 @@
   <link href="https://appyhourstudios.com/news/feed.xml" rel="self"/>
   <link href="https://appyhourstudios.com/news/"/>
   <id>https://appyhourstudios.com/news/</id>
-  <updated>2026-12-09T12:00:00-05:00</updated>
+  <updated>2026-12-15T12:00:00-05:00</updated>
   <author><name>Appy Hour Studios</name></author>
   <icon>https://appyhourstudios.com/assets/icon-192.png</icon>
+  <entry>
+    <title>Skyfill Squares 1.1: a new Daily Sky every night</title>
+    <link href="https://appyhourstudios.com/news/#skyfill-1-1"/>
+    <id>https://appyhourstudios.com/news/#skyfill-1-1</id>
+    <updated>2026-12-15T12:00:00-05:00</updated>
+    <summary>Skyfill&#x27;s biggest update yet gives you a reason to look up every night.</summary>
+    <content type="html">&lt;p&gt;Skyfill&#x27;s biggest update yet gives you a reason to look up every night.&lt;/p&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;strong&gt;Daily Sky:&lt;/strong&gt; a new constellation puzzle every night. Light it within the move limit and earn up to three stars.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Streaks:&lt;/strong&gt; rewards at 3, 7, 14 and 30 days, and Streak Shields for the days you miss.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Missions and the Star Festival:&lt;/strong&gt; three missions a day, and a weekly festival with skies you can only win there.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Game Center:&lt;/strong&gt; leaderboards for Classic, streaks and Journey stars, and eight achievements.&lt;/li&gt;
+        &lt;li&gt;New Journey goals, star chests, Classic games that wait for you, and lots of polish.&lt;/li&gt;
+      &lt;/ul&gt;
+      &lt;p&gt;&lt;a href=&quot;https://appyhourstudios.com/skyfill/&quot;&gt;About Skyfill Squares&lt;/a&gt; · &lt;a href=&quot;https://apps.apple.com/app/id6834922527&quot;&gt;App Store ↗&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Spellbrew 1.1: daily quests, weekly events and Game Center</title>
     <link href="https://appyhourstudios.com/news/#spellbrew-1-1"/>
