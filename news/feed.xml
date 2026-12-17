@@ -5,9 +5,19 @@
   <link href="https://appyhourstudios.com/news/feed.xml" rel="self"/>
   <link href="https://appyhourstudios.com/news/"/>
   <id>https://appyhourstudios.com/news/</id>
-  <updated>2026-12-15T12:00:00-05:00</updated>
+  <updated>2026-12-17T12:00:00-05:00</updated>
   <author><name>Appy Hour Studios</name></author>
   <icon>https://appyhourstudios.com/assets/icon-192.png</icon>
+  <entry>
+    <title>Honeyspell is out</title>
+    <link href="https://appyhourstudios.com/news/#honeyspell-launch"/>
+    <id>https://appyhourstudios.com/news/#honeyspell-launch</id>
+    <updated>2026-12-17T12:00:00-05:00</updated>
+    <summary>Our new word puzzle stars Bea the bee. Every hive is a honeycomb of letters: slide your finger across touching letters to spell a word, and every letter you use fills with honey. Fill every cell before you run out of words.</summary>
+    <content type="html">&lt;p&gt;Our new word puzzle stars Bea the bee. Every hive is a honeycomb of letters: slide your finger across touching letters to spell a word, and every letter you use fills with honey. Fill every cell before you run out of words.&lt;/p&gt;
+      &lt;p&gt;There are twelve gardens and more than 1,000 levels, with new kinds of cells every few levels, a Daily Hive that&#x27;s the same for everyone, and coins to spend decorating Bea&#x27;s Garden. It&#x27;s free, with no timers, and it plays offline.&lt;/p&gt;
+      &lt;p&gt;&lt;a href=&quot;https://appyhourstudios.com/honeyspell/&quot;&gt;About Honeyspell&lt;/a&gt; · &lt;a href=&quot;https://apps.apple.com/app/id6834899121&quot;&gt;App Store ↗&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Skyfill Squares 1.1: a new Daily Sky every night</title>
     <link href="https://appyhourstudios.com/news/#skyfill-1-1"/>
