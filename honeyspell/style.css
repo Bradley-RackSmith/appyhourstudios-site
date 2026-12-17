@@ -93,16 +93,14 @@ h3 { margin: 0 0 6px; font-size: 19px; }
 /* The special cells, each in a little hexagon: four then three, centred, like a row of honeycomb. */
 .cells { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; max-width: 980px; margin: 30px auto 0; }
 .cell { flex: 0 0 calc((100% - 42px) / 4); display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; background: #fff; border-radius: 18px; padding: 20px 14px 18px; box-shadow: 0 5px 0 rgba(217, 134, 8, 0.22); }
-.hex {
-  flex: none; width: 46px; height: 52px; display: grid; place-items: center;
-  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
-  background: var(--h, var(--wax)); color: var(--ink); font: 900 20px/1 ui-rounded, "SF Pro Rounded", -apple-system, sans-serif;
-}
+/* Each cell drawn as it looks in the game (assets/cell-*.svg, from the game's HexCell), shown empty. */
+.hex { flex: none; width: 72px; height: auto; display: block; }
 .cell h3 { font-size: 17px; margin: 0 0 2px; }
 .cell p { margin: 0; color: var(--ink-2); font-size: 15px; }
 .cell .when { font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #955204; }
 @media (max-width: 640px) {
   .cell { flex-basis: 100%; flex-direction: row; align-items: flex-start; text-align: left; gap: 14px; padding: 16px; }
+  .hex { width: 56px; }
 }
 
 /* FAQ */
