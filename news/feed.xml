@@ -5,9 +5,19 @@
   <link href="https://appyhourstudios.com/news/feed.xml" rel="self"/>
   <link href="https://appyhourstudios.com/news/"/>
   <id>https://appyhourstudios.com/news/</id>
-  <updated>2026-12-17T12:00:00-05:00</updated>
+  <updated>2026-12-19T12:00:00-05:00</updated>
   <author><name>Appy Hour Studios</name></author>
   <icon>https://appyhourstudios.com/assets/icon-192.png</icon>
+  <entry>
+    <title>Furlock Hounds is out</title>
+    <link href="https://appyhourstudios.com/news/#furlockhounds-launch"/>
+    <id>https://appyhourstudios.com/news/#furlockhounds-launch</id>
+    <updated>2026-12-19T12:00:00-05:00</updated>
+    <summary>Our new game is a cozy mystery starring Biscuit, a puppy detective with the best nose in Puddlewick. Sniff the scene to learn which suspects were there, follow glowing scent trails through a 3D town, and solve the puzzle behind each lit door to earn a clue. Then name the culprit and return the lost treasure.</summary>
+    <content type="html">&lt;p&gt;Our new game is a cozy mystery starring Biscuit, a puppy detective with the best nose in Puddlewick. Sniff the scene to learn which suspects were there, follow glowing scent trails through a 3D town, and solve the puzzle behind each lit door to earn a clue. Then name the culprit and return the lost treasure.&lt;/p&gt;
+      &lt;p&gt;There are six kinds of puzzle rooms, from word games to logic grids and block puzzles, and twelve villagers to meet. The story cases keep coming, with a new Daily Case every day that&#x27;s the same for everyone. It&#x27;s free to play, with no account needed, and it plays offline.&lt;/p&gt;
+      &lt;p&gt;&lt;a href=&quot;https://appyhourstudios.com/furlockhounds/&quot;&gt;About Furlock Hounds&lt;/a&gt; · &lt;a href=&quot;https://apps.apple.com/app/id6846087427&quot;&gt;App Store ↗&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Honeyspell 1.1: Bea&#x27;s Theme Week</title>
     <link href="https://appyhourstudios.com/news/#honeyspell-1-1"/>

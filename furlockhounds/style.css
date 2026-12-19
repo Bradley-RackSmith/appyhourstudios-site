@@ -264,4 +264,18 @@ section .spot + .features { margin-top: 72px; }
 h1, h2, h3, .tagline, .lede, summary { text-wrap: balance; }
 p, li, figcaption { text-wrap: pretty; }
 
-/* Release day: add "Get the app" (a.nav-cta) to the top bar, styled like Spellbrew's, in gold with ink text. */
+/* "Get the app" in the top bar: a text button to the App Store (Apple's badge stays in the hero and closing band). */
+.nav { align-items: center; }
+.nav a.nav-cta { color: var(--ink); background: var(--gold); padding: 7px 14px; border-radius: 999px; font-weight: 700; white-space: nowrap; }
+.nav a.nav-cta:hover { background: #ffd970; color: var(--ink); }
+@media (max-width: 400px) {
+  .nav { gap: 8px; }
+  .nav a.nav-cta { padding: 6px 12px; }
+  .nav-cta .more { display: none; }  /* just "Get", like the App Store's own button */
+  /* The name is longer than the other games': a tighter bar keeps it clear of Support. */
+  .top .wrap { padding-left: 14px; padding-right: 14px; gap: 8px; }
+  .top .crumbs { gap: 6px; }
+  .top .crumbs .studio { padding-right: 6px; }
+  .top .crumbs .brand { font-size: 14px; gap: 5px; white-space: nowrap; }
+  .top .nav a { font-size: 13px; }
+}
