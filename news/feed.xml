@@ -5,9 +5,19 @@
   <link href="https://appyhourstudios.com/news/feed.xml" rel="self"/>
   <link href="https://appyhourstudios.com/news/"/>
   <id>https://appyhourstudios.com/news/</id>
-  <updated>2026-12-19T12:00:00-05:00</updated>
+  <updated>2026-12-21T12:00:00-05:00</updated>
   <author><name>Appy Hour Studios</name></author>
   <icon>https://appyhourstudios.com/assets/icon-192.png</icon>
+  <entry>
+    <title>Beeplings is out</title>
+    <link href="https://appyhourstudios.com/news/#beeplings-launch"/>
+    <id>https://appyhourstudios.com/news/#beeplings-launch</id>
+    <updated>2026-12-21T12:00:00-05:00</updated>
+    <summary>Our first game for little ones is a learning game for ages 2 to 6. Kids build, paint, charge and program little robots, then wake them up and watch them roll into town. There&#x27;s nothing to read and no voice instructions: outlines, glows and picture cards show what to do, and the robots talk in beeps.</summary>
+    <content type="html">&lt;p&gt;Our first game for little ones is a learning game for ages 2 to 6. Kids build, paint, charge and program little robots, then wake them up and watch them roll into town. There&#x27;s nothing to read and no voice instructions: outlines, glows and picture cards show what to do, and the robots talk in beeps.&lt;/p&gt;
+      &lt;p&gt;Along the way kids practice shapes, colors, counting and first coding, and each skill adjusts to your child on its own. Toy Town and its 12 robots are free to play forever, and Moon Base, Coral Reef and Dino Park are one-time purchases. No ads, no tracking and no subscription, on iPhone and iPad.&lt;/p&gt;
+      &lt;p&gt;&lt;a href=&quot;https://appyhourstudios.com/beeplings/&quot;&gt;About Beeplings&lt;/a&gt; · &lt;a href=&quot;https://apps.apple.com/app/id6838445293&quot;&gt;App Store ↗&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Furlock Hounds is out</title>
     <link href="https://appyhourstudios.com/news/#furlockhounds-launch"/>
