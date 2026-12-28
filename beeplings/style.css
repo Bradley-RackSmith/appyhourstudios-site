@@ -67,6 +67,7 @@ img { max-width: 100%; display: block; }
 .small { font-size: 14px; color: var(--ink-2); }
 .promise { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; margin: 22px 0 0; padding: 0; list-style: none; font-weight: 700; color: var(--ink-2); font-size: 15px; }
 .promise li::before { content: "✓ "; color: var(--leaf); }
+.hero .terms { margin: 14px auto 0; max-width: 560px; }
 
 /* Sections */
 section { padding: 56px 0; }

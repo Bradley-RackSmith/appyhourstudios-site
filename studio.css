@@ -157,6 +157,8 @@ main.wrap { max-width: 1080px; }
 .app h3 a:focus { outline: none; }
 /* The whole card opens the app's site; the App Store link sits above that. */
 .stretch::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.tags { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.cat { font-size: 13px; font-weight: 700; color: var(--muted); }
 .status { padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: 0.02em; white-space: nowrap; }
 .status.live { color: var(--blue-ink); background: rgba(47, 143, 224, 0.12); }
 .status.soon { color: var(--orange-ink); background: rgba(242, 138, 46, 0.13); }
